@@ -1,0 +1,26 @@
+{
+  "model": "TrafficSignCNN (from scratch)",
+  "seed": 42,
+  "device": "cuda",
+  "train_duration_sec": 466.8,
+  "best_epoch": 10,
+  "best_val_f1_macro": 1.0,
+  "test_f1_macro": 0.9944,
+  "speed_limit_submatrix_30_50_80": [
+    [
+      720,
+      0,
+      0
+    ],
+    [
+      2,
+      747,
+      1
+    ],
+    [
+      1,
+      5,
+      624
+    ]
+  ]
+}
