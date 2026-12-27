@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CodeRoute F5 Question Extraction",
+  "type": "object",
+  "required": ["panneau", "situation", "type_de_route", "question"],
+  "additionalProperties": false,
+  "properties": {
+    "panneau": {
+      "type": ["string", "null"],
+      "description": "Nom du panneau mentionné (parmi les 10 classes ou autre), ou null si absent."
+    },
+    "situation": {
+      "type": "string",
+      "description": "Contexte ou manœuvre décrite par le candidat (ex. croisement, dépassement, pluie, nuit)."
+    },
+    "type_de_route": {
+      "type": ["string", "null"],
+      "enum": ["agglomeration", "hors_agglomeration", "autoroute", "zone_travaux", "intersection", "inconnu", null],
+      "description": "Type de route identifié ou null/inconnu si ambigu (déclenche F11)."
+    },
+    "question": {
+      "type": "string",
+      "description": "Question principale reformulée clairement en français."
+    }
+  }
+}

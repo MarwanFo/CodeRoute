@@ -1,0 +1,27 @@
+# Core data & scientific stack (pinned for C9 reproducibility)
+numpy==1.26.4
+pandas==2.2.3
+Pillow==11.0.0
+scikit-learn==1.5.2
+requests==2.32.3
+tqdm==4.67.1
+
+# Testing
+pytest==8.3.4
+
+# Deep Learning & Vision (install PyTorch with CUDA on Colab/Kaggle if needed)
+# torch==2.5.1
+# torchvision==0.20.1
+# grad-cam==1.5.4
+
+# RAG, NLP & Fine-tuning (uncomment when starting Weeks 4-7)
+# pymupdf==1.25.1
+# sentence-transformers==3.3.1
+# faiss-cpu==1.9.0
+# transformers==4.47.1
+# peft==0.14.0
+# datasets==3.2.0
+# langgraph==0.2.60
+# streamlit==1.41.1
+# streamlit-cropper==0.2.2
+# reportlab==4.2.5

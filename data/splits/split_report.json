@@ -1,0 +1,127 @@
+{
+  "seed": 42,
+  "num_classes": 10,
+  "totals": {
+    "train_images": 11160,
+    "train_tracks": 372,
+    "val_images": 2760,
+    "val_tracks": 92,
+    "test_images": 4560
+  },
+  "checks": {
+    "train_val_track_overlap": 0,
+    "exact_sha256_overlap_train_val": 0,
+    "exact_sha256_overlap_train_test": 0,
+    "exact_sha256_overlap_val_test": 0,
+    "perceptual_dhash_overlap_train_val": 9,
+    "perceptual_dhash_overlap_train_test": 21,
+    "perceptual_dhash_overlap_val_test": 5
+  },
+  "per_class": {
+    "01_speed_limit_30": {
+      "gtsrb_id": 1,
+      "label_idx": 0,
+      "label_fr": "Limitation à 30 km/h",
+      "train_images": 1770,
+      "train_tracks": 59,
+      "val_images": 450,
+      "val_tracks": 15,
+      "test_images": 720
+    },
+    "02_speed_limit_50": {
+      "gtsrb_id": 2,
+      "label_idx": 1,
+      "label_fr": "Limitation à 50 km/h",
+      "train_images": 1800,
+      "train_tracks": 60,
+      "val_images": 450,
+      "val_tracks": 15,
+      "test_images": 750
+    },
+    "05_speed_limit_80": {
+      "gtsrb_id": 5,
+      "label_idx": 2,
+      "label_fr": "Limitation à 80 km/h",
+      "train_images": 1500,
+      "train_tracks": 50,
+      "val_images": 360,
+      "val_tracks": 12,
+      "test_images": 630
+    },
+    "09_no_passing": {
+      "gtsrb_id": 9,
+      "label_idx": 3,
+      "label_fr": "Dépassement interdit",
+      "train_images": 1170,
+      "train_tracks": 39,
+      "val_images": 300,
+      "val_tracks": 10,
+      "test_images": 480
+    },
+    "13_yield": {
+      "gtsrb_id": 13,
+      "label_idx": 4,
+      "label_fr": "Cédez le passage",
+      "train_images": 1740,
+      "train_tracks": 58,
+      "val_images": 420,
+      "val_tracks": 14,
+      "test_images": 720
+    },
+    "14_stop": {
+      "gtsrb_id": 14,
+      "label_idx": 5,
+      "label_fr": "Stop",
+      "train_images": 600,
+      "train_tracks": 20,
+      "val_images": 150,
+      "val_tracks": 5,
+      "test_images": 270
+    },
+    "17_no_entry": {
+      "gtsrb_id": 17,
+      "label_idx": 6,
+      "label_fr": "Sens interdit",
+      "train_images": 900,
+      "train_tracks": 30,
+      "val_images": 210,
+      "val_tracks": 7,
+      "test_images": 360
+    },
+    "25_roadworks": {
+      "gtsrb_id": 25,
+      "label_idx": 7,
+      "label_fr": "Travaux",
+      "train_images": 1200,
+      "train_tracks": 40,
+      "val_images": 300,
+      "val_tracks": 10,
+      "test_images": 480
+    },
+    "27_pedestrians": {
+      "gtsrb_id": 27,
+      "label_idx": 8,
+      "label_fr": "Piétons (danger)",
+      "train_images": 180,
+      "train_tracks": 6,
+      "val_images": 60,
+      "val_tracks": 2,
+      "test_images": 60
+    },
+    "40_roundabout": {
+      "gtsrb_id": 40,
+      "label_idx": 9,
+      "label_fr": "Sens giratoire obligatoire",
+      "train_images": 300,
+      "train_tracks": 10,
+      "val_images": 60,
+      "val_tracks": 2,
+      "test_images": 90
+    }
+  },
+  "val_ratio": 0.2,
+  "removed_leaked_tracks": [
+    "00014_00023"
+  ],
+  "removed_leaked_images": 30
+}

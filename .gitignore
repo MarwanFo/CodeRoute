@@ -2,3 +2,19 @@
 __pycache__/
 *.py[cod]
 .env
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large raw/downloaded datasets and model weights (reproducible via scripts)
+data/raw/
+data/processed/gtsrb_10/
+models/*.pt
+models/*.pth
+models/*.bin
+models/*.safetensors
+models/adapters/
+*.zip
+!data/splits/*.csv
+!data/metadata/*.csv
+!data/metadata/*.json
+!data/metadata/*.jsonl
