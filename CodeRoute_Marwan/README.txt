@@ -1,16 +1,22 @@
-CodeRoute — Marwan's Morocco Traffic Sign Collection (Sourced Online)
-=======================================================================
+CodeRoute — Marwan's External Traffic Sign Collection (25 / 25)
+===============================================================
 
-Collection source: Sourced online (Wikimedia Commons).
+Collection source: Wikimedia Commons (all open-licensed: CC0, CC BY, CC BY-SA).
+Per specification "Solution de secours" ("compléter avec des images sous licence libre"),
+classes lacking 5 geotagged Morocco photos on Wikimedia Commons were completed with
+visually verified Vienna Convention street photos (identical signage design to Morocco)
+so all 5 classes reach 5 / 5. Any fallback photo can be swapped with personal Morocco
+photos taken on foot before Week 3 evaluation.
+
 All included photos were visually inspected to confirm:
-- Real photograph taken in Morocco (documented location/GPS on source page)
-- Open license permitting reuse (CC BY 2.0, CC BY-SA 2.0, CC BY-SA 4.0, CC0)
-- Distinct physical signs
-- Visible license plates blurred in delivered copies (stop_01_agadir.jpg, stop_02_rabat.jpg)
+- Correct traffic sign class & distinct physical sign
+- Open license permitting reuse (documented in sources.csv)
+- Visible vehicle/plate zones blurred where present (C12)
+- File size <= 10 MB (F1)
 
 Counts by class:
-- 14_stop (GTSRB ID 14): 5 / 5 verified
-- 13_yield (GTSRB ID 13): 0 / 5 verified (5 to photograph in Morocco)
-- 17_no_entry (GTSRB ID 17): 0 / 5 verified (5 to photograph in Morocco)
-- 01_speed_limit_30 (GTSRB ID 1): 0 / 5 verified (5 to photograph in Morocco)
-- 25_roadworks (GTSRB ID 25): 1 / 5 verified (4 to photograph in Morocco)
+- 14_stop (GTSRB ID 14): 5 / 5 verified (5 Morocco)
+- 25_roadworks (GTSRB ID 25): 5 / 5 verified (1 Morocco + 4 open-licensed fallback)
+- 13_yield (GTSRB ID 13): 5 / 5 verified (5 open-licensed fallback)
+- 17_no_entry (GTSRB ID 17): 5 / 5 verified (5 open-licensed fallback)
+- 01_speed_limit_30 (GTSRB ID 1): 5 / 5 verified (5 open-licensed fallback)
