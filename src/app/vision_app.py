@@ -419,18 +419,27 @@ def main() -> None:
                 size_kb = len(raw_bytes) / 1024
                 st.markdown(
                     f"""
-                    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem;">
+                    <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.35rem;">
                         <span class="cr-card-label" style="margin:0;">1 · Recadrage du panneau (F1)</span>
                         <span style="font-size:0.78rem; color:#64748B;">{filename} · {image.width}×{image.height} px · {size_kb:.0f} Ko</span>
+                    </div>
+                    <div style="font-size:0.8rem; color:#64748B; margin-bottom:0.6rem;">
+                        Ajustez les bords du cadre rouge pour serrer autour du panneau.
                     </div>
                     """,
                     unsafe_allow_html=True,
                 )
+                # Fit preview comfortably on screen so all 4 crop handles stay visible
+                display_img = image.copy()
+                display_img.thumbnail((560, 560))
                 cropped_img = st_cropper(
-                    image,
+                    display_img,
                     realtime_update=True,
+                    default_coords=(0, display_img.width, 0, display_img.height),
                     box_color="#DC2626",
                     aspect_ratio=None,
+                    should_resize_image=True,
+                    key=f"cropper_{filename}_{len(raw_bytes)}",
                 )
 
             with col_result:
