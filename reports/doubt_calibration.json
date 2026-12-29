@@ -1,0 +1,24 @@
+{
+  "resnet18": {
+    "model_type": "resnet18",
+    "calibration_split": "data/splits/val.csv",
+    "val_samples": 2760,
+    "val_accuracy": 1.0,
+    "percentile": 2.0,
+    "prob_threshold": 0.9289,
+    "energy_threshold": 4.7578,
+    "val_prob_median": 0.943,
+    "val_energy_median": 5.1091
+  },
+  "cnn_scratch": {
+    "model_type": "cnn_scratch",
+    "calibration_split": "data/splits/val.csv",
+    "val_samples": 2760,
+    "val_accuracy": 1.0,
+    "percentile": 2.0,
+    "prob_threshold": 0.7813,
+    "energy_threshold": 3.6538,
+    "val_prob_median": 0.9539,
+    "val_energy_median": 5.1035
+  }
+}

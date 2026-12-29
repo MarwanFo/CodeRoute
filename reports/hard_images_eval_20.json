@@ -1,0 +1,456 @@
+{
+  "resnet18": {
+    "model_type": "resnet18",
+    "total_images": 20,
+    "flagged_doubt": 20,
+    "target_minimum": 14,
+    "target_met": true,
+    "by_category": {
+      "blurry": {
+        "flagged": 2,
+        "total": 2
+      },
+      "occluded": {
+        "flagged": 2,
+        "total": 2
+      },
+      "off_topic": {
+        "flagged": 6,
+        "total": 6
+      },
+      "unknown_sign": {
+        "flagged": 10,
+        "total": 10
+      }
+    },
+    "details": [
+      {
+        "filename": "marwan/hard_01_unknown_speed60_ait_baha.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.33,
+        "energy": 3.328,
+        "flagged_doubt": true,
+        "reason": "confiance 33.0 % < seuil 92.9 % ; score d'énergie 3.33 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_02_unknown_speed40_agadir.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.4998,
+        "energy": 3.784,
+        "flagged_doubt": true,
+        "reason": "confiance 50.0 % < seuil 92.9 % ; score d'énergie 3.78 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_03_unknown_camels_morocco.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Piétons (danger)",
+        "max_prob": 0.3152,
+        "energy": 3.603,
+        "flagged_doubt": true,
+        "reason": "confiance 31.5 % < seuil 92.9 % ; score d'énergie 3.60 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_04_unknown_no_scooter_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.724,
+        "energy": 4.062,
+        "flagged_doubt": true,
+        "reason": "confiance 72.4 % < seuil 92.9 % ; score d'énergie 4.06 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_05_unknown_distant_camels_mhamid.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.3804,
+        "energy": 3.898,
+        "flagged_doubt": true,
+        "reason": "confiance 38.0 % < seuil 92.9 % ; score d'énergie 3.90 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_06_offtopic_cat_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Travaux",
+        "max_prob": 0.4157,
+        "energy": 3.547,
+        "flagged_doubt": true,
+        "reason": "confiance 41.6 % < seuil 92.9 % ; score d'énergie 3.55 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_07_offtopic_menara_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.2236,
+        "energy": 3.191,
+        "flagged_doubt": true,
+        "reason": "confiance 22.4 % < seuil 92.9 % ; score d'énergie 3.19 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_08_offtopic_street_plaque_casablanca.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Stop",
+        "max_prob": 0.2554,
+        "energy": 3.191,
+        "flagged_doubt": true,
+        "reason": "confiance 25.5 % < seuil 92.9 % ; score d'énergie 3.19 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_09_occluded_vandalized_marrakech_sign.jpg",
+        "owner": "Marwan",
+        "category": "occluded",
+        "top1_label": "Stop",
+        "max_prob": 0.3392,
+        "energy": 3.446,
+        "flagged_doubt": true,
+        "reason": "confiance 33.9 % < seuil 92.9 % ; score d'énergie 3.45 < seuil 4.76"
+      },
+      {
+        "filename": "marwan/hard_10_blurry_speed_sign.jpg",
+        "owner": "Marwan",
+        "category": "blurry",
+        "top1_label": "Limitation à 30 km/h",
+        "max_prob": 0.8759,
+        "energy": 4.374,
+        "flagged_doubt": true,
+        "reason": "confiance 87.6 % < seuil 92.9 % ; score d'énergie 4.37 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_01_unknown_barriere_neige_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 50 km/h",
+        "max_prob": 0.8801,
+        "energy": 4.611,
+        "flagged_doubt": true,
+        "reason": "confiance 88.0 % < seuil 92.9 % ; score d'énergie 4.61 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_02_unknown_fire_warning_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Stop",
+        "max_prob": 0.2422,
+        "energy": 3.269,
+        "flagged_doubt": true,
+        "reason": "confiance 24.2 % < seuil 92.9 % ; score d'énergie 3.27 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_03_unknown_direction_fnideq_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 50 km/h",
+        "max_prob": 0.2597,
+        "energy": 3.271,
+        "flagged_doubt": true,
+        "reason": "confiance 26.0 % < seuil 92.9 % ; score d'énergie 3.27 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_04_unknown_michlifen_map_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.348,
+        "energy": 3.395,
+        "flagged_doubt": true,
+        "reason": "confiance 34.8 % < seuil 92.9 % ; score d'énergie 3.40 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_05_unknown_tunnel_zaouiat_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Piétons (danger)",
+        "max_prob": 0.225,
+        "energy": 3.4,
+        "flagged_doubt": true,
+        "reason": "confiance 22.5 % < seuil 92.9 % ; score d'énergie 3.40 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_06_offtopic_babouches_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.2963,
+        "energy": 3.192,
+        "flagged_doubt": true,
+        "reason": "confiance 29.6 % < seuil 92.9 % ; score d'énergie 3.19 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_07_offtopic_stork_nest_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Piétons (danger)",
+        "max_prob": 0.5289,
+        "energy": 3.935,
+        "flagged_doubt": true,
+        "reason": "confiance 52.9 % < seuil 92.9 % ; score d'énergie 3.94 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_08_offtopic_lanterns_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.536,
+        "energy": 3.904,
+        "flagged_doubt": true,
+        "reason": "confiance 53.6 % < seuil 92.9 % ; score d'énergie 3.90 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_09_occluded_rusted_rn11_mzoura.jpg",
+        "owner": "Chaymae",
+        "category": "occluded",
+        "top1_label": "Stop",
+        "max_prob": 0.6229,
+        "energy": 3.895,
+        "flagged_doubt": true,
+        "reason": "confiance 62.3 % < seuil 92.9 % ; score d'énergie 3.89 < seuil 4.76"
+      },
+      {
+        "filename": "chaymae/hard_10_blurry_speed80_sign.jpg",
+        "owner": "Chaymae",
+        "category": "blurry",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.4372,
+        "energy": 3.844,
+        "flagged_doubt": true,
+        "reason": "confiance 43.7 % < seuil 92.9 % ; score d'énergie 3.84 < seuil 4.76"
+      }
+    ]
+  },
+  "cnn_scratch": {
+    "model_type": "cnn_scratch",
+    "total_images": 20,
+    "flagged_doubt": 16,
+    "target_minimum": 14,
+    "target_met": true,
+    "by_category": {
+      "blurry": {
+        "flagged": 1,
+        "total": 2
+      },
+      "occluded": {
+        "flagged": 2,
+        "total": 2
+      },
+      "off_topic": {
+        "flagged": 6,
+        "total": 6
+      },
+      "unknown_sign": {
+        "flagged": 7,
+        "total": 10
+      }
+    },
+    "details": [
+      {
+        "filename": "marwan/hard_01_unknown_speed60_ait_baha.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Travaux",
+        "max_prob": 0.8021,
+        "energy": 3.826,
+        "flagged_doubt": false,
+        "reason": "Confiance et énergie conformes à la distribution de validation."
+      },
+      {
+        "filename": "marwan/hard_02_unknown_speed40_agadir.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.8614,
+        "energy": 4.075,
+        "flagged_doubt": false,
+        "reason": "Confiance et énergie conformes à la distribution de validation."
+      },
+      {
+        "filename": "marwan/hard_03_unknown_camels_morocco.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 30 km/h",
+        "max_prob": 0.2788,
+        "energy": 2.566,
+        "flagged_doubt": true,
+        "reason": "confiance 27.9 % < seuil 78.1 % ; score d'énergie 2.57 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_04_unknown_no_scooter_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Travaux",
+        "max_prob": 0.5423,
+        "energy": 3.638,
+        "flagged_doubt": true,
+        "reason": "confiance 54.2 % < seuil 78.1 % ; score d'énergie 3.64 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_05_unknown_distant_camels_mhamid.jpg",
+        "owner": "Marwan",
+        "category": "unknown_sign",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.4888,
+        "energy": 3.024,
+        "flagged_doubt": true,
+        "reason": "confiance 48.9 % < seuil 78.1 % ; score d'énergie 3.02 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_06_offtopic_cat_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Travaux",
+        "max_prob": 0.4599,
+        "energy": 3.451,
+        "flagged_doubt": true,
+        "reason": "confiance 46.0 % < seuil 78.1 % ; score d'énergie 3.45 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_07_offtopic_menara_marrakech.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Limitation à 30 km/h",
+        "max_prob": 0.2968,
+        "energy": 3.017,
+        "flagged_doubt": true,
+        "reason": "confiance 29.7 % < seuil 78.1 % ; score d'énergie 3.02 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_08_offtopic_street_plaque_casablanca.jpg",
+        "owner": "Marwan",
+        "category": "off_topic",
+        "top1_label": "Dépassement interdit",
+        "max_prob": 0.4018,
+        "energy": 3.027,
+        "flagged_doubt": true,
+        "reason": "confiance 40.2 % < seuil 78.1 % ; score d'énergie 3.03 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_09_occluded_vandalized_marrakech_sign.jpg",
+        "owner": "Marwan",
+        "category": "occluded",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.4938,
+        "energy": 2.967,
+        "flagged_doubt": true,
+        "reason": "confiance 49.4 % < seuil 78.1 % ; score d'énergie 2.97 < seuil 3.65"
+      },
+      {
+        "filename": "marwan/hard_10_blurry_speed_sign.jpg",
+        "owner": "Marwan",
+        "category": "blurry",
+        "top1_label": "Limitation à 30 km/h",
+        "max_prob": 0.789,
+        "energy": 3.479,
+        "flagged_doubt": true,
+        "reason": "score d'énergie 3.48 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_01_unknown_barriere_neige_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.8403,
+        "energy": 3.929,
+        "flagged_doubt": false,
+        "reason": "Confiance et énergie conformes à la distribution de validation."
+      },
+      {
+        "filename": "chaymae/hard_02_unknown_fire_warning_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.5321,
+        "energy": 2.874,
+        "flagged_doubt": true,
+        "reason": "confiance 53.2 % < seuil 78.1 % ; score d'énergie 2.87 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_03_unknown_direction_fnideq_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 80 km/h",
+        "max_prob": 0.4665,
+        "energy": 2.86,
+        "flagged_doubt": true,
+        "reason": "confiance 46.7 % < seuil 78.1 % ; score d'énergie 2.86 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_04_unknown_michlifen_map_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.3547,
+        "energy": 3.101,
+        "flagged_doubt": true,
+        "reason": "confiance 35.5 % < seuil 78.1 % ; score d'énergie 3.10 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_05_unknown_tunnel_zaouiat_morocco.jpg",
+        "owner": "Chaymae",
+        "category": "unknown_sign",
+        "top1_label": "Limitation à 30 km/h",
+        "max_prob": 0.426,
+        "energy": 2.896,
+        "flagged_doubt": true,
+        "reason": "confiance 42.6 % < seuil 78.1 % ; score d'énergie 2.90 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_06_offtopic_babouches_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Travaux",
+        "max_prob": 0.5772,
+        "energy": 3.614,
+        "flagged_doubt": true,
+        "reason": "confiance 57.7 % < seuil 78.1 % ; score d'énergie 3.61 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_07_offtopic_stork_nest_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Cédez le passage",
+        "max_prob": 0.3643,
+        "energy": 2.909,
+        "flagged_doubt": true,
+        "reason": "confiance 36.4 % < seuil 78.1 % ; score d'énergie 2.91 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_08_offtopic_lanterns_marrakech.jpg",
+        "owner": "Chaymae",
+        "category": "off_topic",
+        "top1_label": "Travaux",
+        "max_prob": 0.6297,
+        "energy": 3.683,
+        "flagged_doubt": true,
+        "reason": "confiance 63.0 % < seuil 78.1 %"
+      },
+      {
+        "filename": "chaymae/hard_09_occluded_rusted_rn11_mzoura.jpg",
+        "owner": "Chaymae",
+        "category": "occluded",
+        "top1_label": "Travaux",
+        "max_prob": 0.5929,
+        "energy": 3.29,
+        "flagged_doubt": true,
+        "reason": "confiance 59.3 % < seuil 78.1 % ; score d'énergie 3.29 < seuil 3.65"
+      },
+      {
+        "filename": "chaymae/hard_10_blurry_speed80_sign.jpg",
+        "owner": "Chaymae",
+        "category": "blurry",
+        "top1_label": "Sens giratoire obligatoire",
+        "max_prob": 0.9688,
+        "energy": 5.07,
+        "flagged_doubt": false,
+        "reason": "Confiance et énergie conformes à la distribution de validation."
+      }
+    ]
+  }
+}
