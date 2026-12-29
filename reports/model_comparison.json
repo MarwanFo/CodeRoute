@@ -1,0 +1,60 @@
+[
+  {
+    "model_type": "cnn_scratch",
+    "display_name": "CNN from scratch (TrafficSignCNN)",
+    "owner": "Marwan",
+    "device_eval": "cuda",
+    "image_size": 64,
+    "trainable_params": 1207402,
+    "checkpoint_size_mb": 4.63,
+    "train_duration_sec": 466.8,
+    "best_val_f1_macro": 1.0,
+    "test_f1_macro": 0.9944,
+    "test_accuracy": 0.9961,
+    "test_samples": 4560,
+    "total_errors": 18,
+    "speed_limit_errors_30_50_80": 9,
+    "avg_inference_ms": 1.2,
+    "per_class_f1": {
+      "Limitation à 30 km/h": 0.9959,
+      "Limitation à 50 km/h": 0.9947,
+      "Limitation à 80 km/h": 0.9944,
+      "Dépassement interdit": 1.0,
+      "Cédez le passage": 0.9986,
+      "Stop": 1.0,
+      "Sens interdit": 1.0,
+      "Travaux": 0.9927,
+      "Piétons (danger)": 1.0,
+      "Sens giratoire obligatoire": 0.9677
+    }
+  },
+  {
+    "model_type": "resnet18",
+    "display_name": "ResNet18 pré-entraîné (ImageNet)",
+    "owner": "Chaymae",
+    "device_eval": "cuda",
+    "image_size": 128,
+    "trainable_params": 11181642,
+    "checkpoint_size_mb": 42.73,
+    "train_duration_sec": 533.0,
+    "best_val_f1_macro": 1.0,
+    "test_f1_macro": 0.9971,
+    "test_accuracy": 0.9987,
+    "test_samples": 4560,
+    "total_errors": 6,
+    "speed_limit_errors_30_50_80": 3,
+    "avg_inference_ms": 2.59,
+    "per_class_f1": {
+      "Limitation à 30 km/h": 0.9986,
+      "Limitation à 50 km/h": 0.998,
+      "Limitation à 80 km/h": 0.9992,
+      "Dépassement interdit": 1.0,
+      "Cédez le passage": 0.9993,
+      "Stop": 1.0,
+      "Sens interdit": 1.0,
+      "Travaux": 0.9979,
+      "Piétons (danger)": 0.9836,
+      "Sens giratoire obligatoire": 0.9945
+    }
+  }
+]

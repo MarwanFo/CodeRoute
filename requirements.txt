@@ -6,12 +6,18 @@ scikit-learn==1.5.2
 requests==2.32.3
 tqdm==4.67.1
 
-# Testing
+# Testing & Visualization
 pytest==8.3.4
+matplotlib==3.11.2
 
-# Deep Learning & Vision (install PyTorch with CUDA on Colab/Kaggle if needed)
-# torch==2.5.1
-# torchvision==0.20.1
+# Vision UI (F1-F2)
+pyarrow==18.1.0
+streamlit==1.41.1
+streamlit-cropper==0.2.2
+
+# Deep Learning & Vision (install PyTorch CUDA on GPU machines or Colab/Kaggle)
+# torch==2.6.0
+# torchvision==0.21.0
 # grad-cam==1.5.4
 
 # RAG, NLP & Fine-tuning (uncomment when starting Weeks 4-7)
@@ -22,6 +28,4 @@ pytest==8.3.4
 # peft==0.14.0
 # datasets==3.2.0
 # langgraph==0.2.60
-# streamlit==1.41.1
-# streamlit-cropper==0.2.2
 # reportlab==4.2.5
