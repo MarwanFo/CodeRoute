@@ -9,5 +9,5 @@
 
 ## Analyse de l'écart (GTSRB → scènes réelles)
 - Sur GTSRB, les modèles reçoivent des vignettes ROI serrées (`F1 = 0.9971` / `0.9944`). Sur des photos de rue complètes non recadrées, le panneau n'occupe souvent que 5 à 25 % de l'image, entouré d'arbres, véhicules et façades.
-- Le détecteur **F4** signale majoritairement un doute sur ces scènes trop larges et invite le candidat à **recadrer plus serré** (F1), ce qui restaure la reconnaissance (ex. `stop_01_agadir.jpg` : `37.3 %` brut → `89.8 % Stop` après recadrage).
+- Le détecteur **F4** signale majoritairement un doute sur ces scènes trop larges et invite le candidat à **recadrer plus serré** (F1). La comparaison appariée sur les 50 images est dans `reports/external_crop_comparison.md`.
 - S'y ajoute le décalage de domaine : panneaux Stop marocains en arabe (`قف`), panneaux travaux temporaires jaunes vs blancs, angles et éclairages variés.

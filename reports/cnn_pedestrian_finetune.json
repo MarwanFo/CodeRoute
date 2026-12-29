@@ -1,0 +1,74 @@
+{
+  "source_checkpoint": "models\\cnn_scratch_best.pt",
+  "candidate_checkpoint": "models\\cnn_scratch_pedestrian_candidate.pt",
+  "training_source": "data/splits/train.csv only; no external photos",
+  "selection_source": "data/splits/val.csv only",
+  "pedestrian_idx": 8,
+  "pedestrian_train_count": 180,
+  "pedestrian_oversampling_weight": 4,
+  "seed": 42,
+  "duration_seconds": 164.7,
+  "baseline_val": {
+    "samples": 2760,
+    "loss": 0.056944,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "pedestrian_recall": 1.0
+  },
+  "best_candidate_val": {
+    "samples": 2760,
+    "loss": 0.015315,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "pedestrian_recall": 1.0,
+    "epoch": 3,
+    "train_loss": 0.217224
+  },
+  "history": [
+    {
+      "samples": 2760,
+      "loss": 0.018125,
+      "accuracy": 0.999275,
+      "macro_f1": 0.998799,
+      "pedestrian_recall": 1.0,
+      "epoch": 1,
+      "train_loss": 0.224733
+    },
+    {
+      "samples": 2760,
+      "loss": 0.017514,
+      "accuracy": 0.999638,
+      "macro_f1": 0.999049,
+      "pedestrian_recall": 1.0,
+      "epoch": 2,
+      "train_loss": 0.218659
+    },
+    {
+      "samples": 2760,
+      "loss": 0.015315,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "pedestrian_recall": 1.0,
+      "epoch": 3,
+      "train_loss": 0.217224
+    },
+    {
+      "samples": 2760,
+      "loss": 0.017368,
+      "accuracy": 0.999638,
+      "macro_f1": 0.999049,
+      "pedestrian_recall": 1.0,
+      "epoch": 4,
+      "train_loss": 0.216983
+    },
+    {
+      "samples": 2760,
+      "loss": 0.017351,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "pedestrian_recall": 1.0,
+      "epoch": 5,
+      "train_loss": 0.21621
+    }
+  ]
+}

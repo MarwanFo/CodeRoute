@@ -8,6 +8,7 @@ Run locally:
 from __future__ import annotations
 
 import json
+import hashlib
 import sys
 import time
 from pathlib import Path
@@ -25,6 +26,7 @@ from src.rag.generator import CitedRAGAnswerer
 from src.rag.indexer import RAG_INDEX_DIR
 from src.rag.retriever import RuleRetriever
 from src.vision.explainability import compute_gradcam, overlay_gradcam, predict_with_doubt
+from src.vision.crop_suggestion import suggest_red_sign_crop
 from src.vision.inference import (
     DEFAULT_CHECKPOINTS,
     ImageValidationError,
@@ -265,38 +267,83 @@ def main() -> None:
                     f'<div style="font-size:0.8rem; color:#64748B; margin-bottom:0.6rem;">Ajustez les bords du cadre rouge pour serrer autour du panneau.</div>',
                     unsafe_allow_html=True,
                 )
-                display_img = image.copy()
-                display_img.thumbnail((560, 560))
-                cropped_img = st_cropper(
-                    display_img,
+                file_key = hashlib.sha256(raw_bytes).hexdigest()[:12]
+                crop_coords_key = f"crop_coords_{file_key}"
+                crop_version_key = f"crop_version_{file_key}"
+                full_coords = (0, image.width, 0, image.height)
+                suggestion = suggest_red_sign_crop(image)
+                suggested_coords = None
+                if suggestion is not None:
+                    suggested_image = image.crop(suggestion)
+                    _, suggested_doubt = predict_with_doubt(
+                        load_classifier(selected_model), suggested_image, k=1
+                    )
+                    if not suggested_doubt.is_doubt:
+                        x1, y1, x2, y2 = suggestion
+                        suggested_coords = (x1, x2, y1, y2)
+                if crop_coords_key not in st.session_state:
+                    st.session_state[crop_coords_key] = suggested_coords or full_coords
+                if suggested_coords is not None:
+                    auto_col, reset_col = st.columns(2)
+                    with auto_col:
+                        if st.button("Cadrer la zone rouge", key=f"suggest_crop_{file_key}"):
+                            st.session_state[crop_coords_key] = suggested_coords
+                            st.session_state[crop_version_key] = st.session_state.get(crop_version_key, 0) + 1
+                    with reset_col:
+                        if st.button("Voir la photo entière", key=f"reset_crop_{file_key}"):
+                            st.session_state[crop_coords_key] = full_coords
+                            st.session_state[crop_version_key] = st.session_state.get(crop_version_key, 0) + 1
+                    st.caption("Cadrage initial proposé automatiquement. Vérifiez le cadre rouge et ajustez-le si nécessaire.")
+                cropped_img, crop_box = st_cropper(
+                    image,
                     realtime_update=True,
-                    default_coords=(0, display_img.width, 0, display_img.height),
+                    default_coords=st.session_state[crop_coords_key],
                     box_color="#DC2626",
                     aspect_ratio=None,
+                    return_type="both",
                     should_resize_image=True,
-                    key=f"cropper_{filename}_{len(raw_bytes)}",
+                    key=f"cropper_v2_{file_key}_{st.session_state.get(crop_version_key, 0)}",
                 )
+                # The widget is resized for display, but its crop is taken from
+                # the original photo. Keep the analysis preview bounded so
+                # Grad-CAM does not allocate a full-resolution overlay.
+                analysis_img = cropped_img.copy()
+                analysis_img.thumbnail((1024, 1024))
+                crop_fraction = (crop_box["width"] * crop_box["height"]) / (image.width * image.height)
+                if crop_fraction > 0.8:
+                    st.warning(
+                        "Le cadre rouge couvre presque toute la photo. Glissez ses bords pour ne garder "
+                        "que le panneau, puis attendez la nouvelle analyse. Les scores sur la scène entière "
+                        "peuvent désigner un autre panneau."
+                    )
 
             with col_result:
                 st.markdown('<div class="cr-card-label">2 · Classement Top 3, Grad-CAM & Doute (F2–F4)</div>', unsafe_allow_html=True)
 
                 clf = load_classifier(selected_model)
                 t0 = time.perf_counter()
-                preds, doubt = predict_with_doubt(clf, cropped_img, k=3)
+                preds, doubt = predict_with_doubt(clf, analysis_img, k=3)
                 gradcam_img = None
-                if show_gradcam:
-                    hm, _, _, _ = compute_gradcam(clf, cropped_img, target_class=preds[0].label_idx)
-                    gradcam_img = overlay_gradcam(cropped_img, hm, alpha=cam_alpha)
+                if show_gradcam and not doubt.is_doubt:
+                    hm, _, _, _ = compute_gradcam(clf, analysis_img, target_class=preds[0].label_idx)
+                    gradcam_img = overlay_gradcam(analysis_img, hm, alpha=cam_alpha)
                 elapsed_ms = (time.perf_counter() - t0) * 1000.0
                 top1 = preds[0]
 
                 if doubt.is_doubt:
+                    guidance = (
+                        "Le cadre rouge couvre presque toute la photo. Resserrez-le autour du panneau avant "
+                        "d'interpréter les scores."
+                        if crop_fraction > 0.8
+                        else "Si la photo contient un des 10 panneaux pris en charge, cadrez-le plus serré. "
+                             "Sinon, ignorez les scores du modèle : ils ne prouvent pas la présence d’un panneau."
+                    )
                     st.markdown(
                         f'<div class="cr-card-doubt">'
                         f'<div class="cr-card-label" style="color:#B45309;">Signalement de doute (F4)</div>'
                         f'<div style="font-size:0.95rem; font-weight:600; color:#78350F; margin-bottom:0.35rem;">'
-                        f'Cadrage plus serré recommandé — prédiction incertaine</div>'
-                        f'<div style="font-size:0.84rem; color:#92400E; margin-bottom:0.5rem;">{doubt.message_fr}</div>'
+                        f'Aucun panneau reconnu de manière fiable</div>'
+                        f'<div style="font-size:0.84rem; color:#92400E; margin-bottom:0.5rem;">{guidance}</div>'
                         f'<div class="cr-meta-row">'
                         f'<span class="cr-badge cr-badge-warn">Confiance : {doubt.max_prob*100:.1f} % (seuil {doubt.prob_threshold*100:.1f} %)</span>'
                         f'<span class="cr-badge cr-badge-warn">Énergie : {doubt.energy:.2f} (seuil {doubt.energy_threshold:.2f})</span>'
@@ -318,9 +365,11 @@ def main() -> None:
                     )
 
                 img_c1, img_c2 = st.columns(2, gap="medium")
-                img_c1.image(cropped_img, caption="Zone analysée (F1)", use_container_width=True)
+                img_c1.image(analysis_img, caption="Zone analysée (F1)", use_container_width=True)
                 if gradcam_img is not None:
                     img_c2.image(gradcam_img, caption="Superposition Grad-CAM (F3)", use_container_width=True)
+                elif doubt.is_doubt and show_gradcam:
+                    img_c2.caption("Grad-CAM masqué : aucune prédiction fiable à expliquer.")
 
                 rows_html = []
                 for p in preds:
@@ -339,13 +388,18 @@ def main() -> None:
                         f'</div></div>'
                     )
 
-                st.markdown(
+                ranking_html = (
                     f'<div class="cr-card" style="margin-top:0.8rem;">'
                     f'<div class="cr-card-label">Distribution des 3 classes les plus probables (F2)</div>'
                     f'<div class="cr-rank-list">{"".join(rows_html)}</div>'
-                    f'</div>',
-                    unsafe_allow_html=True,
+                    f'</div>'
                 )
+                if doubt.is_doubt:
+                    with st.expander("Scores bruts non validés (diagnostic)", expanded=False):
+                        st.caption("Le modèle répartit toujours ses scores entre 10 classes, même si la photo ne contient aucun panneau.")
+                        st.markdown(ranking_html, unsafe_allow_html=True)
+                else:
+                    st.markdown(ranking_html, unsafe_allow_html=True)
 
     with tab_rag:
         st.markdown('<div class="cr-card-label">Assistant réglementaire · NARSA & Code de la route marocain (F6–F8)</div>', unsafe_allow_html=True)
@@ -458,11 +512,15 @@ def main() -> None:
     with tab_external:
         md_20 = PROJECT_ROOT / "reports" / "hard_images_eval_20.md"
         md_50 = PROJECT_ROOT / "reports" / "external_eval_50.md"
+        md_crop = PROJECT_ROOT / "reports" / "external_crop_comparison.md"
         if md_20.exists():
             st.markdown(md_20.read_text(encoding="utf-8"))
         st.markdown("---")
         if md_50.exists():
             st.markdown(md_50.read_text(encoding="utf-8"))
+        if md_crop.exists():
+            st.markdown("---")
+            st.markdown(md_crop.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

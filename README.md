@@ -75,3 +75,24 @@ CodeRoute/
 - **Dataset principal** : GTSRB (Institut für Neuroinformatik, Ruhr-Universität Bochum — archive publique ERDA)
 - **Embeddings & RAG** : Modèles open-source Hugging Face + FAISS/Chroma local
 - **LLM & Fine-Tuning** : Modèle ouvert 1–3B (PEFT / QLoRA) + inférence locale (Ollama / Transformers)
+
+## Évaluation de la vision sur les photos externes
+
+L'interface propose un cadrage initial autour d'une zone rouge lorsqu'il passe le contrôle de doute ; l'utilisateur doit vérifier et peut ajuster ce cadre ou revenir à la photo entière. Cette aide ne détecte pas tous les panneaux. Pour mesurer l'effet du recadrage manuel sur les mêmes 50 photos et les mêmes poids :
+
+```bash
+python scripts/evaluate_external_crops.py
+```
+
+Les cadres annotés visuellement sont dans `data/external_rois.csv`. Le script vérifie le SHA-256 et les dimensions de chaque image, puis écrit les prédictions détaillées dans `reports/external_crop_comparison.json` et la synthèse dans `reports/external_crop_comparison.md`. Il n'entraîne pas les modèles et ne règle pas les seuils sur le jeu externe.
+
+| Modèle | Photo entière | Panneau recadré manuellement |
+|---|---:|---:|
+| ResNet18, Top-1 | 12 % | 90 % |
+| CNN from scratch, Top-1 | 8 % | 82 % |
+
+Ce jeu externe contient 8 photos documentées au Maroc et 42 photos de remplacement sous licence libre. Le résultat recadré suppose que la position du panneau est connue : il ne mesure pas une détection automatique.
+
+### Expérience CNN sur les panneaux piétons
+
+La variante « passage piéton avec bandes » des photos externes n'est pas représentée dans les images GTSRB 27. Avec huit autres photos A13b sous licence libre et une contrainte préservant les autres classes, un candidat CNN atteint 3/5 au lieu de 0/5 sur les piétons externes recadrés et 86 % au lieu de 82 % sur les 50 images ; les travaux restent à 5/5, mais « Sens interdit » passe de 4/5 à 3/5. Ce candidat reste expérimental et n'a pas remplacé le CNN de l'application. Le protocole, les sources et les résultats sont dans [`reports/cnn_pedestrian_experiment.md`](reports/cnn_pedestrian_experiment.md). De nouvelles photos indépendantes sont nécessaires pour confirmer cette amélioration.

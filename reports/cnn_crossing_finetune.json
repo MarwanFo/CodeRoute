@@ -1,0 +1,76 @@
+{
+  "source_checkpoint": "models\\cnn_scratch_best.pt",
+  "candidate_checkpoint": "models\\cnn_scratch_crossing_candidate.pt",
+  "training_source": "data/splits/train.csv and independent CC BY-SA A13b photos",
+  "selection_source": "data/splits/val.csv only",
+  "external_test_images_used_for_training": 0,
+  "supplemental_crossing_photos": 8,
+  "pedestrian_idx": 8,
+  "pedestrian_train_count": 180,
+  "pedestrian_oversampling_weight": 4,
+  "seed": 42,
+  "duration_seconds": 108.3,
+  "baseline_val": {
+    "samples": 2760,
+    "loss": 0.056944,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "pedestrian_recall": 1.0
+  },
+  "best_candidate_val": {
+    "samples": 2760,
+    "loss": 0.015329,
+    "accuracy": 0.999638,
+    "macro_f1": 0.999049,
+    "pedestrian_recall": 1.0,
+    "epoch": 3,
+    "train_loss": 0.220073
+  },
+  "history": [
+    {
+      "samples": 2760,
+      "loss": 0.01577,
+      "accuracy": 0.999638,
+      "macro_f1": 0.999049,
+      "pedestrian_recall": 1.0,
+      "epoch": 1,
+      "train_loss": 0.233034
+    },
+    {
+      "samples": 2760,
+      "loss": 0.016927,
+      "accuracy": 0.999275,
+      "macro_f1": 0.997368,
+      "pedestrian_recall": 1.0,
+      "epoch": 2,
+      "train_loss": 0.22329
+    },
+    {
+      "samples": 2760,
+      "loss": 0.015329,
+      "accuracy": 0.999638,
+      "macro_f1": 0.999049,
+      "pedestrian_recall": 1.0,
+      "epoch": 3,
+      "train_loss": 0.220073
+    },
+    {
+      "samples": 2760,
+      "loss": 0.019468,
+      "accuracy": 0.998913,
+      "macro_f1": 0.996387,
+      "pedestrian_recall": 1.0,
+      "epoch": 4,
+      "train_loss": 0.219593
+    },
+    {
+      "samples": 2760,
+      "loss": 0.015675,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "pedestrian_recall": 1.0,
+      "epoch": 5,
+      "train_loss": 0.215331
+    }
+  ]
+}

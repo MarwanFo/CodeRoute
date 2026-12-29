@@ -1,0 +1,162 @@
+{
+  "baseline": {
+    "checkpoint": "models\\cnn_scratch_best.pt",
+    "gtsrb_test": {
+      "samples": 4560,
+      "accuracy": 0.9961,
+      "macro_f1": 0.9944,
+      "pedestrian_recall": 1.0
+    },
+    "external_crop": {
+      "samples": 50,
+      "top1_accuracy": 0.82,
+      "top3_accuracy": 0.96,
+      "macro_f1": 0.7982,
+      "flagged_doubt": 16
+    },
+    "external_pedestrians_correct": 0,
+    "external_crop_errors_without_doubt": 3,
+    "external_by_class": {
+      "1": {
+        "label": "Limitation à 30 km/h",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "2": {
+        "label": "Limitation à 50 km/h",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "5": {
+        "label": "Limitation à 80 km/h",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "9": {
+        "label": "Dépassement interdit",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "13": {
+        "label": "Cédez le passage",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "14": {
+        "label": "Stop",
+        "raw_correct": 1,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "17": {
+        "label": "Sens interdit",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "25": {
+        "label": "Travaux",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "27": {
+        "label": "Piétons (danger)",
+        "raw_correct": 0,
+        "crop_correct": 0,
+        "samples": 5
+      },
+      "40": {
+        "label": "Sens giratoire obligatoire",
+        "raw_correct": 3,
+        "crop_correct": 4,
+        "samples": 5
+      }
+    }
+  },
+  "candidate": {
+    "checkpoint": "models\\cnn_scratch_crossing_candidate.pt",
+    "gtsrb_test": {
+      "samples": 4560,
+      "accuracy": 0.9969,
+      "macro_f1": 0.995,
+      "pedestrian_recall": 1.0
+    },
+    "external_crop": {
+      "samples": 50,
+      "top1_accuracy": 0.84,
+      "top3_accuracy": 0.96,
+      "macro_f1": 0.8482,
+      "flagged_doubt": 13
+    },
+    "external_pedestrians_correct": 4,
+    "external_crop_errors_without_doubt": 2,
+    "external_by_class": {
+      "1": {
+        "label": "Limitation à 30 km/h",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "2": {
+        "label": "Limitation à 50 km/h",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "5": {
+        "label": "Limitation à 80 km/h",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "9": {
+        "label": "Dépassement interdit",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "13": {
+        "label": "Cédez le passage",
+        "raw_correct": 0,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "14": {
+        "label": "Stop",
+        "raw_correct": 1,
+        "crop_correct": 5,
+        "samples": 5
+      },
+      "17": {
+        "label": "Sens interdit",
+        "raw_correct": 0,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "25": {
+        "label": "Travaux",
+        "raw_correct": 0,
+        "crop_correct": 2,
+        "samples": 5
+      },
+      "27": {
+        "label": "Piétons (danger)",
+        "raw_correct": 4,
+        "crop_correct": 4,
+        "samples": 5
+      },
+      "40": {
+        "label": "Sens giratoire obligatoire",
+        "raw_correct": 2,
+        "crop_correct": 4,
+        "samples": 5
+      }
+    }
+  }
+}
