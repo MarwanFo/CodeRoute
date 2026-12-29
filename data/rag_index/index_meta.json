@@ -1,0 +1,8 @@
+{
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dim": 384,
+  "num_documents": 10,
+  "num_chunks": 64,
+  "built_at_utc": "2026-12-29T15:58:49.130755+00:00",
+  "corpus_dir": "data/rag_corpus"
+}

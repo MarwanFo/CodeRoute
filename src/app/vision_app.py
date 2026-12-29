@@ -21,6 +21,8 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.config import SELECTED_CLASSES
+from src.rag.indexer import RAG_INDEX_DIR
+from src.rag.retriever import RuleRetriever
 from src.vision.explainability import compute_gradcam, overlay_gradcam, predict_with_doubt
 from src.vision.inference import (
     DEFAULT_CHECKPOINTS,
@@ -126,6 +128,13 @@ def load_classifier(model_type: str) -> SignClassifier:
     return SignClassifier(model_type=model_type)
 
 
+@st.cache_resource
+def load_retriever() -> RuleRetriever | None:
+    if not (RAG_INDEX_DIR / "faiss.index").exists():
+        return None
+    return RuleRetriever()
+
+
 def _load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
@@ -203,8 +212,9 @@ def main() -> None:
     comp_data = _load_json(PROJECT_ROOT / "reports" / "model_comparison.json") or []
     selected_model, show_gradcam, cam_alpha = render_sidebar(available_models, comp_data)
 
-    tab_analyze, tab_compare, tab_external = st.tabs([
+    tab_analyze, tab_rag, tab_compare, tab_external = st.tabs([
         "Analyse d'un panneau (F1–F4)",
+        "Recherche de règles (F6)",
         "Comparaison des modèles (C3)",
         "Évaluation externe & Doute (50 + 20)",
     ])
@@ -335,6 +345,56 @@ def main() -> None:
                     f'</div>',
                     unsafe_allow_html=True,
                 )
+
+    with tab_rag:
+        st.markdown('<div class="cr-card-label">Base documentaire officielle · NARSA & Code de la route marocain (F6)</div>', unsafe_allow_html=True)
+        retriever = load_retriever()
+        if retriever is None:
+            st.markdown(
+                '<div class="cr-error">Index RAG non construit. Exécutez <code>python scripts/build_rag_index.py</code>.</div>',
+                unsafe_allow_html=True,
+            )
+        else:
+            meta = retriever.meta
+            st.markdown(
+                f'<div class="cr-meta-row" style="margin-bottom:0.9rem;">'
+                f'<span class="cr-badge">{meta.get("num_documents", 0)} documents officiels</span>'
+                f'<span class="cr-badge">{meta.get("num_chunks", 0)} passages indexés</span>'
+                f'<span class="cr-badge">{meta.get("embedding_model", "")}</span>'
+                f'</div>',
+                unsafe_allow_html=True,
+            )
+            q_col, k_col = st.columns([3.2, 0.8])
+            with q_col:
+                rag_query = st.text_input(
+                    "Rechercher une règle du Code de la route",
+                    placeholder="Ex. Quelle est la différence entre un carrefour à sens giratoire et un rond-point ?",
+                )
+            with k_col:
+                top_k = st.selectbox("Passages", options=[3, 5, 8], index=1)
+
+            if rag_query.strip():
+                t0 = time.perf_counter()
+                passages = retriever.search(rag_query, top_k=top_k)
+                rag_ms = (time.perf_counter() - t0) * 1000.0
+                st.caption(f"{len(passages)} passages retrouvés en {rag_ms:.1f} ms")
+                for p in passages:
+                    st.markdown(
+                        f'<div class="cr-card">'
+                        f'<div style="display:flex; justify-content:space-between; align-items:baseline; gap:0.75rem; margin-bottom:0.35rem;">'
+                        f'<span style="font-weight:600; font-size:0.95rem; color:#0F172A;">#{p.rank} · {p.title}</span>'
+                        f'<span class="cr-badge cr-badge-score">Score {p.score:.3f}</span>'
+                        f'</div>'
+                        f'<div class="cr-meta-row" style="margin-bottom:0.55rem;">'
+                        f'<span class="cr-badge">{p.organization}</span>'
+                        f'<span class="cr-badge">{p.publication_date}</span>'
+                        f'<span class="cr-badge">{p.page_or_section}</span>'
+                        f'</div>'
+                        f'<div style="font-size:0.88rem; color:#334155; line-height:1.6;">{p.text}</div>'
+                        f'<div style="margin-top:0.45rem; font-size:0.78rem;"><a href="{p.url}" target="_blank" style="color:#1D4ED8; text-decoration:none;">Consulter la source officielle →</a></div>'
+                        f'</div>',
+                        unsafe_allow_html=True,
+                    )
 
     with tab_compare:
         if len(comp_data) >= 2:
