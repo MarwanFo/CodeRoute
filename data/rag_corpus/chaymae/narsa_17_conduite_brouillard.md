@@ -1,0 +1,15 @@
+# La conduite par temps de brouillard : défis et conseils
+
+Source officielle : Agence Nationale de la Sécurité Routière (NARSA) · Date : 2025-03-24 · Lien : https://www.narsa-securiteroutiere.ma/fr/la-conduite-par-temps-de-brouillard-defis-et-conseils/
+
+Le brouillard est l’un des phénomènes météorologiques les plus dangereux pour la conduite, car il réduit considérablement la visibilité et augmente le risque d’accidents. Dans cet article, nous examinerons les effets du brouillard sur la conduite et partagerons quelques conseils pour éviter les accidents dans de telles conditions.
+
+
+## Les effets du brouillard sur la conduite
+
+Lorsque le brouillard est dense, la visibilité peut être réduite à quelques mètres, rendant l’évitement d’obstacles soudains très difficile et augmentant considérablement le risque d’accidents. Le brouillard réduit la visibilité et altère la réactivité du conducteur. L’effacement des repères routiers et l’apparition soudaine de véhicules compliquent l’anticipation des mouvements des autres usagers, nécessitant une concentration maximale et des réflexes rapides pour éviter les collisions. De plus, Le brouillard perturbe la perception des distances : les véhicules proches peuvent sembler plus éloignés qu’ils ne le sont réellement, et inversement. Cette confusion peut entraîner des décisions dangereuses, comme des freinages brusques ou des dépassements risqués, augmentant le risque d’accidents graves.
+
+
+## Conseils pour la conduite en cas de brouillard
+
+Par temps de brouillard, réduisez votre vitesse et augmentez la distance de sécurité pour pouvoir freiner à tout moment. Limitez les dépassements et les changements de voie pour réduire les risques de collision. L’usage des feux antibrouillard est vivement recommandé par temps de brouillard, leur position basse permettant de percer la brume et d’améliorer la visibilité. À l’inverse, les feux de route sont déconseillés, car ils se réfléchissent sur le brouillard et réduisent la visibilité. Ouvrir légèrement les fenêtres peut aider à percevoir les sons des autres véhicules sur la route, et il est crucial d’activer le système de dégivrage pour maintenir une visibilité claire à travers le pare-brise avant et arrière. Face au stress que peut engendrer la conduite en brouillard, il est important de rester calme et patient, d’éviter les distractions comme le téléphone ou la musique, et gardez un haut niveau de vigilance en surveillant régulièrement les rétroviseurs. Lorsque la densité du brouillard rend la conduite impraticable, il est préférable de s’arrêter dans un endroit sûr et d’attendre l’amélioration des conditions. Il est crucial de laisser les feux allumés pour rendre le véhicule visible aux autres usagers et prévenir tout risque de collision. La conduite par temps de brouillard représente un défi pour tous les usagers de la route. Pour garantir la sécurité, il est essentiel de réduire la vitesse, de respecter les règles de conduite et, en cas de faible visibilité, de s’arrêter dans un lieu sûr jusqu’à l’amélioration des conditions.

@@ -21,6 +21,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.config import SELECTED_CLASSES
+from src.rag.generator import CitedRAGAnswerer
 from src.rag.indexer import RAG_INDEX_DIR
 from src.rag.retriever import RuleRetriever
 from src.vision.explainability import compute_gradcam, overlay_gradcam, predict_with_doubt
@@ -214,7 +215,7 @@ def main() -> None:
 
     tab_analyze, tab_rag, tab_compare, tab_external = st.tabs([
         "Analyse d'un panneau (F1–F4)",
-        "Recherche de règles (F6)",
+        "Assistant règles & RAG (F6–F8)",
         "Comparaison des modèles (C3)",
         "Évaluation externe & Doute (50 + 20)",
     ])
@@ -347,7 +348,7 @@ def main() -> None:
                 )
 
     with tab_rag:
-        st.markdown('<div class="cr-card-label">Base documentaire officielle · NARSA & Code de la route marocain (F6)</div>', unsafe_allow_html=True)
+        st.markdown('<div class="cr-card-label">Assistant réglementaire · NARSA & Code de la route marocain (F6–F8)</div>', unsafe_allow_html=True)
         retriever = load_retriever()
         if retriever is None:
             st.markdown(
@@ -367,34 +368,58 @@ def main() -> None:
             q_col, k_col = st.columns([3.2, 0.8])
             with q_col:
                 rag_query = st.text_input(
-                    "Rechercher une règle du Code de la route",
+                    "Poser une question sur le Code de la route marocain",
                     placeholder="Ex. Quelle est la différence entre un carrefour à sens giratoire et un rond-point ?",
                 )
             with k_col:
                 top_k = st.selectbox("Passages", options=[3, 5, 8], index=1)
 
             if rag_query.strip():
+                answerer = CitedRAGAnswerer(retriever)
                 t0 = time.perf_counter()
-                passages = retriever.search(rag_query, top_k=top_k)
+                rag_res = answerer.answer(rag_query, top_k=top_k)
                 rag_ms = (time.perf_counter() - t0) * 1000.0
-                st.caption(f"{len(passages)} passages retrouvés en {rag_ms:.1f} ms")
-                for p in passages:
+
+                if not rag_res.found:
                     st.markdown(
-                        f'<div class="cr-card">'
-                        f'<div style="display:flex; justify-content:space-between; align-items:baseline; gap:0.75rem; margin-bottom:0.35rem;">'
-                        f'<span style="font-weight:600; font-size:0.95rem; color:#0F172A;">#{p.rank} · {p.title}</span>'
-                        f'<span class="cr-badge cr-badge-score">Score {p.score:.3f}</span>'
-                        f'</div>'
-                        f'<div class="cr-meta-row" style="margin-bottom:0.55rem;">'
-                        f'<span class="cr-badge">{p.organization}</span>'
-                        f'<span class="cr-badge">{p.publication_date}</span>'
-                        f'<span class="cr-badge">{p.page_or_section}</span>'
-                        f'</div>'
-                        f'<div style="font-size:0.88rem; color:#334155; line-height:1.6;">{p.text}</div>'
-                        f'<div style="margin-top:0.45rem; font-size:0.78rem;"><a href="{p.url}" target="_blank" style="color:#1D4ED8; text-decoration:none;">Consulter la source officielle →</a></div>'
+                        f'<div class="cr-card-doubt">'
+                        f'<div class="cr-card-label" style="color:#B45309;">Absence d\'information dans le corpus (F8)</div>'
+                        f'<div style="font-size:0.92rem; font-weight:600; color:#78350F; margin-bottom:0.3rem;">Information non trouvée</div>'
+                        f'<div style="font-size:0.86rem; color:#92400E;">{rag_res.answer_fr}</div>'
                         f'</div>',
                         unsafe_allow_html=True,
                     )
+                else:
+                    st.markdown(
+                        f'<div class="cr-card">'
+                        f'<div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem;">'
+                        f'<span class="cr-card-label" style="margin:0;">Réponse sourcée (F7)</span>'
+                        f'<span class="cr-badge cr-badge-score">{rag_ms:.0f} ms · {len(rag_res.citations)} source(s)</span>'
+                        f'</div>'
+                        f'</div>',
+                        unsafe_allow_html=True,
+                    )
+                    st.markdown(rag_res.answer_fr)
+
+                if rag_res.passages:
+                    with st.expander(f"Passages officiels consultables ({len(rag_res.passages)}) — F6", expanded=rag_res.found):
+                        for p in rag_res.passages:
+                            st.markdown(
+                                f'<div class="cr-card">'
+                                f'<div style="display:flex; justify-content:space-between; align-items:baseline; gap:0.75rem; margin-bottom:0.35rem;">'
+                                f'<span style="font-weight:600; font-size:0.95rem; color:#0F172A;">#{p.rank} · {p.title}</span>'
+                                f'<span class="cr-badge cr-badge-score">Score {p.score:.3f}</span>'
+                                f'</div>'
+                                f'<div class="cr-meta-row" style="margin-bottom:0.55rem;">'
+                                f'<span class="cr-badge">{p.organization}</span>'
+                                f'<span class="cr-badge">{p.publication_date}</span>'
+                                f'<span class="cr-badge">{p.page_or_section}</span>'
+                                f'</div>'
+                                f'<div style="font-size:0.88rem; color:#334155; line-height:1.6;">{p.text}</div>'
+                                f'<div style="margin-top:0.45rem; font-size:0.78rem;"><a href="{p.url}" target="_blank" style="color:#1D4ED8; text-decoration:none;">Consulter la source officielle →</a></div>'
+                                f'</div>',
+                                unsafe_allow_html=True,
+                            )
 
     with tab_compare:
         if len(comp_data) >= 2:
