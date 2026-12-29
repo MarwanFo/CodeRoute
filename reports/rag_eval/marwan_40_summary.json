@@ -1,0 +1,29 @@
+{
+  "metric": "passage Recall@5 (one expected chunk per question)",
+  "questions": 40,
+  "passage_hits_at_5": 36,
+  "passage_recall_at_5": 0.9,
+  "document_hits_at_5": 38,
+  "document_recall_at_5": 0.95,
+  "mrr_at_5": 0.7183333333333333,
+  "hits_by_owner": {
+    "Chaymae": {
+      "hit": 17,
+      "total": 20
+    },
+    "Marwan": {
+      "hit": 19,
+      "total": 20
+    }
+  },
+  "missed_ids": [
+    "M01",
+    "M03",
+    "M12",
+    "M26"
+  ],
+  "index_model": "intfloat/multilingual-e5-small",
+  "index_chunks": 139,
+  "questions_sha256": "250ee1803bb353ec93e0ce755936d26ba27103a67d733eb4bde3a497a8b4ef94",
+  "index_sha256": "9eede3ed247d608da4bac47a77c7d4885128678dc09c212895e398ff58c98f5e"
+}

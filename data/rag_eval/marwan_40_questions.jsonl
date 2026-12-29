@@ -1,0 +1,40 @@
+{"id":"M01","question":"Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?","expected_chunk_id":"DOC_11_s2_c1"}
+{"id":"M02","question":"Quels réflexes adopter en voiture à l'entrée ou à la sortie des classes ?","expected_chunk_id":"DOC_11_s3_c1"}
+{"id":"M03","question":"Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?","expected_chunk_id":"DOC_12_s2_c1"}
+{"id":"M04","question":"Que doit vérifier un piéton avant de traverser sur un passage protégé ?","expected_chunk_id":"DOC_12_s3_c1"}
+{"id":"M05","question":"Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?","expected_chunk_id":"DOC_13_s2_c1"}
+{"id":"M06","question":"Comment un conducteur débutant doit-il aborder un trajet de nuit ou sous la pluie ?","expected_chunk_id":"DOC_13_s3_c1"}
+{"id":"M07","question":"À quoi sert normalement la voie de gauche sur une route à plusieurs voies ?","expected_chunk_id":"DOC_14_s2_c1"}
+{"id":"M08","question":"Quels risques crée une occupation permanente de la voie de gauche ?","expected_chunk_id":"DOC_14_s3_c1"}
+{"id":"M09","question":"Dans quels cas la bande d'arrêt d'urgence sur autoroute peut-elle servir ?","expected_chunk_id":"DOC_15_s2_c1"}
+{"id":"M10","question":"Pourquoi est-il dangereux de rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?","expected_chunk_id":"DOC_15_s3_c1"}
+{"id":"M11","question":"Comment la pluie peut-elle gêner la visibilité dans les vitres et les rétroviseurs ?","expected_chunk_id":"DOC_16_s2_c1"}
+{"id":"M12","question":"Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?","expected_chunk_id":"DOC_16_s3_c1"}
+{"id":"M13","question":"Pourquoi le brouillard rend-il l'anticipation des obstacles difficile ?","expected_chunk_id":"DOC_17_s2_c1"}
+{"id":"M14","question":"Quels feux utiliser et quelle distance garder lorsqu'on roule dans le brouillard ?","expected_chunk_id":"DOC_17_s3_c1"}
+{"id":"M15","question":"En quoi l'énergie cinétique aggrave-t-elle les conséquences d'un choc à grande vitesse ?","expected_chunk_id":"DOC_18_s2_c1"}
+{"id":"M16","question":"Pourquoi certains jeunes conducteurs prennent-ils des risques liés à la vitesse ?","expected_chunk_id":"DOC_18_s3_c1"}
+{"id":"M17","question":"Que conseille la prévention au sujet du smartphone quand on conduit ?","expected_chunk_id":"DOC_19_s2_c1"}
+{"id":"M18","question":"Pourquoi la fatigue au volant fait-elle partie des comportements dangereux ?","expected_chunk_id":"DOC_19_s6_c1"}
+{"id":"M19","question":"Pourquoi faut-il laisser davantage de distance de sécurité derrière un camion ?","expected_chunk_id":"DOC_20_s2_c1"}
+{"id":"M20","question":"Pourquoi faut-il baisser les pleins phares quand on croise un poids lourd la nuit ?","expected_chunk_id":"DOC_20_s3_c1"}
+{"id":"M21","question":"Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?","expected_chunk_id":"DOC_01_s2_c1"}
+{"id":"M22","question":"À une intersection régulée par un panneau stop, que doit faire le conducteur ?","expected_chunk_id":"DOC_01_s3_c1"}
+{"id":"M23","question":"Quelle différence de priorité existe entre un carrefour giratoire et un rond-point ?","expected_chunk_id":"DOC_02_s2_c2"}
+{"id":"M24","question":"Quels panneaux ou marquages annoncent un carrefour à sens giratoire ?","expected_chunk_id":"DOC_02_s3_c1"}
+{"id":"M25","question":"Comment l'excès de vitesse modifie-t-il la distance d'arrêt du véhicule ?","expected_chunk_id":"DOC_03_s2_c1"}
+{"id":"M26","question":"Comment adapter sa vitesse aux conditions météo et à l'état de la route ?","expected_chunk_id":"DOC_03_s3_c1"}
+{"id":"M27","question":"À 90 km/h, quelle distance parcourt-on pendant une seconde de réaction ?","expected_chunk_id":"DOC_04_s2_c1"}
+{"id":"M28","question":"Quels facteurs déterminent les limitations de vitesse en ville et sur les routes nationales ?","expected_chunk_id":"DOC_04_s3_c1"}
+{"id":"M29","question":"Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?","expected_chunk_id":"DOC_05_s2_c1"}
+{"id":"M30","question":"Comment préparer un dépassement sûr et revenir ensuite sur sa voie ?","expected_chunk_id":"DOC_05_s3_c1"}
+{"id":"M31","question":"Quel écart latéral garder en dépassant un cycliste en ville ou hors agglomération ?","expected_chunk_id":"DOC_06_s2_c1"}
+{"id":"M32","question":"Quand vaut-il mieux renoncer à doubler à cause du contexte de la route ?","expected_chunk_id":"DOC_06_s3_c1"}
+{"id":"M33","question":"Pourquoi les passages pour piétons protègent-ils les usagers vulnérables ?","expected_chunk_id":"DOC_07_s2_c1"}
+{"id":"M34","question":"Que signifient les feux rouge et vert pour un piéton qui veut traverser ?","expected_chunk_id":"DOC_07_s3_c1"}
+{"id":"M35","question":"Pourquoi un léger excès de vitesse en ville peut-il mettre un piéton en danger ?","expected_chunk_id":"DOC_08_s2_c1"}
+{"id":"M36","question":"Que doit faire un automobiliste près des passages piétons en milieu urbain ?","expected_chunk_id":"DOC_08_s3_c1"}
+{"id":"M37","question":"En quoi téléphoner en conduisant ralentit-il la réaction face à un imprévu ?","expected_chunk_id":"DOC_09_s2_c1"}
+{"id":"M38","question":"Le kit mains libres élimine-t-il les risques de distraction au volant ?","expected_chunk_id":"DOC_09_s3_c1"}
+{"id":"M39","question":"Pourquoi le non-port de la ceinture est-il sanctionné sur la route ?","expected_chunk_id":"DOC_10_s2_c1"}
+{"id":"M40","question":"Qui peut contrôler le port de la ceinture de sécurité lors d'un contrôle routier ?","expected_chunk_id":"DOC_10_s3_c1"}

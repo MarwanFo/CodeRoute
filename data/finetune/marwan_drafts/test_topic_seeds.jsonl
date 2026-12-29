@@ -1,0 +1,25 @@
+{"panneau": "Limitation à 30 km/h", "contexte_suggere": "je vois plusieurs véhicules dans la voie voisine"}
+{"panneau": "Limitation à 30 km/h", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Limitation à 30 km/h", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Limitation à 50 km/h", "contexte_suggere": "je vois plusieurs véhicules dans la voie voisine"}
+{"panneau": "Limitation à 50 km/h", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Limitation à 50 km/h", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Limitation à 80 km/h", "contexte_suggere": "je vois plusieurs véhicules dans la voie voisine"}
+{"panneau": "Limitation à 80 km/h", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Limitation à 80 km/h", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Dépassement interdit", "contexte_suggere": "je vois plusieurs véhicules dans la voie voisine"}
+{"panneau": "Dépassement interdit", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Dépassement interdit", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Cédez le passage", "contexte_suggere": "je vois plusieurs véhicules dans la voie voisine"}
+{"panneau": "Cédez le passage", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Cédez le passage", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Stop", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Stop", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Sens interdit", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Sens interdit", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Travaux", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Travaux", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Piétons (danger)", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Piétons (danger)", "contexte_suggere": "je transporte des passagers"}
+{"panneau": "Sens giratoire obligatoire", "contexte_suggere": "la lumière du soleil m'éblouit"}
+{"panneau": "Sens giratoire obligatoire", "contexte_suggere": "je transporte des passagers"}
