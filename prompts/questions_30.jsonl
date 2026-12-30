@@ -1,0 +1,30 @@
+{"id":"C01","question":"Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?","expected_chunk_id":"DOC_11_s2_c1"}
+{"id":"C02","question":"Quels réflexes adopter en voiture à l'entrée ou à la sortie des classes ?","expected_chunk_id":"DOC_11_s3_c1"}
+{"id":"C03","question":"Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?","expected_chunk_id":"DOC_12_s2_c1"}
+{"id":"C04","question":"Que doit vérifier un piéton avant de traverser sur un passage protégé ?","expected_chunk_id":"DOC_12_s3_c1"}
+{"id":"C05","question":"Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?","expected_chunk_id":"DOC_13_s2_c1"}
+{"id":"C06","question":"Comment un conducteur débutant doit-il aborder un trajet de nuit ou sous la pluie ?","expected_chunk_id":"DOC_13_s3_c1"}
+{"id":"C07","question":"À quoi sert normalement la voie de gauche sur une route à plusieurs voies ?","expected_chunk_id":"DOC_14_s2_c1"}
+{"id":"C08","question":"Quels risques crée une occupation permanente de la voie de gauche ?","expected_chunk_id":"DOC_14_s3_c1"}
+{"id":"C09","question":"Dans quels cas la bande d'arrêt d'urgence sur autoroute peut-elle servir ?","expected_chunk_id":"DOC_15_s2_c1"}
+{"id":"C10","question":"Pourquoi est-il dangereux de rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?","expected_chunk_id":"DOC_15_s3_c1"}
+{"id":"C11","question":"Comment la pluie peut-elle gêner la visibilité dans les vitres et les rétroviseurs ?","expected_chunk_id":"DOC_16_s2_c1"}
+{"id":"C12","question":"Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?","expected_chunk_id":"DOC_16_s3_c1"}
+{"id":"C13","question":"Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?","expected_chunk_id":"DOC_01_s2_c1"}
+{"id":"C14","question":"À une intersection régulée par un panneau stop, que doit faire le conducteur ?","expected_chunk_id":"DOC_01_s3_c1"}
+{"id":"C15","question":"Quelle différence de priorité existe entre un carrefour giratoire et un rond-point ?","expected_chunk_id":"DOC_02_s2_c2"}
+{"id":"C16","question":"Quels panneaux ou marquages annoncent un carrefour à sens giratoire ?","expected_chunk_id":"DOC_02_s3_c1"}
+{"id":"C17","question":"Comment l'excès de vitesse modifie-t-il la distance d'arrêt du véhicule ?","expected_chunk_id":"DOC_03_s2_c1"}
+{"id":"C18","question":"Comment adapter sa vitesse aux conditions météo et à l'état de la route ?","expected_chunk_id":"DOC_03_s3_c1"}
+{"id":"C19","question":"À 90 km/h, quelle distance parcourt-on pendant une seconde de réaction ?","expected_chunk_id":"DOC_04_s2_c1"}
+{"id":"C20","question":"Quels facteurs déterminent les limitations de vitesse en ville et sur les routes nationales ?","expected_chunk_id":"DOC_04_s3_c1"}
+{"id":"C21","question":"Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?","expected_chunk_id":"DOC_05_s2_c1"}
+{"id":"C22","question":"Comment préparer un dépassement sûr et revenir ensuite sur sa voie ?","expected_chunk_id":"DOC_05_s3_c1"}
+{"id":"C23","question":"Quel écart latéral garder en dépassant un cycliste en ville ou hors agglomération ?","expected_chunk_id":"DOC_06_s2_c1"}
+{"id":"C24","question":"Quand vaut-il mieux renoncer à doubler à cause du contexte de la route ?","expected_chunk_id":"DOC_06_s3_c1"}
+{"id":"C25","question":"Quelle est la capitale du Japon ?","expected_chunk_id":null}
+{"id":"C26","question":"Quelle est la recette du tajine au citron ?","expected_chunk_id":null}
+{"id":"C27","question":"À quelle date aura lieu le prochain concert à Rabat ?","expected_chunk_id":null}
+{"id":"C28","question":"Combien coûte un billet d'avion Casablanca–Tokyo ?","expected_chunk_id":null}
+{"id":"C29","question":"Quel est le score du dernier match de football ?","expected_chunk_id":null}
+{"id":"C30","question":"Quel temps fera-t-il demain à Agadir ?","expected_chunk_id":null}

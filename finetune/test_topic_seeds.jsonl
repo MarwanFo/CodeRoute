@@ -1,0 +1,25 @@
+{"theme": "Limitation à 30 km/h", "contexte_a_ecrire_et_annoter_manuellement": "la chaussée est humide"}
+{"theme": "Limitation à 50 km/h", "contexte_a_ecrire_et_annoter_manuellement": "il fait sombre"}
+{"theme": "Limitation à 80 km/h", "contexte_a_ecrire_et_annoter_manuellement": "je suis derrière un poids lourd"}
+{"theme": "Dépassement interdit", "contexte_a_ecrire_et_annoter_manuellement": "une personne attend au bord de la route"}
+{"theme": "Cédez le passage", "contexte_a_ecrire_et_annoter_manuellement": "le trafic ralentit brusquement"}
+{"theme": "Stop", "contexte_a_ecrire_et_annoter_manuellement": "je dois bientôt changer de direction"}
+{"theme": "Sens interdit", "contexte_a_ecrire_et_annoter_manuellement": "les marquages sont difficiles à voir"}
+{"theme": "Travaux", "contexte_a_ecrire_et_annoter_manuellement": "je roule avec un conducteur débutant"}
+{"theme": "Piétons (danger)", "contexte_a_ecrire_et_annoter_manuellement": "un scooter me suit de près"}
+{"theme": "Sens giratoire obligatoire", "contexte_a_ecrire_et_annoter_manuellement": "un véhicule est garé près du panneau"}
+{"theme": null, "contexte_a_ecrire_et_annoter_manuellement": "je dois bientôt changer de direction"}
+{"theme": "Limitation à 50 km/h", "contexte_a_ecrire_et_annoter_manuellement": "les marquages sont difficiles à voir"}
+{"theme": "Limitation à 80 km/h", "contexte_a_ecrire_et_annoter_manuellement": "je roule avec un conducteur débutant"}
+{"theme": null, "contexte_a_ecrire_et_annoter_manuellement": "un scooter me suit de près"}
+{"theme": "Cédez le passage", "contexte_a_ecrire_et_annoter_manuellement": "un véhicule est garé près du panneau"}
+{"theme": "Stop", "contexte_a_ecrire_et_annoter_manuellement": "une ambulance arrive derrière moi"}
+{"theme": null, "contexte_a_ecrire_et_annoter_manuellement": "la circulation est très dense"}
+{"theme": "Travaux", "contexte_a_ecrire_et_annoter_manuellement": "un bus s'arrête devant moi"}
+{"theme": "Piétons (danger)", "contexte_a_ecrire_et_annoter_manuellement": "une voiture arrive de la droite"}
+{"theme": null, "contexte_a_ecrire_et_annoter_manuellement": "un vélo circule à proximité"}
+{"theme": "Limitation à 30 km/h", "contexte_a_ecrire_et_annoter_manuellement": "la chaussée est humide"}
+{"theme": "Limitation à 50 km/h", "contexte_a_ecrire_et_annoter_manuellement": "il fait sombre"}
+{"theme": null, "contexte_a_ecrire_et_annoter_manuellement": "je suis derrière un poids lourd"}
+{"theme": "Dépassement interdit", "contexte_a_ecrire_et_annoter_manuellement": "une personne attend au bord de la route"}
+{"theme": "Cédez le passage", "contexte_a_ecrire_et_annoter_manuellement": "le trafic ralentit brusquement"}
