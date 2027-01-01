@@ -26,9 +26,7 @@ faiss-cpu==1.9.0
 sentence-transformers==3.3.1
 beautifulsoup4==4.15.0
 
-# NLP Fine-Tuning & Agent (uncomment when starting Weeks 5-7)
-# transformers==4.47.1
-# peft==0.14.0
-# datasets==3.2.0
+# NLP Fine-Tuning (F5): install requirements-f5.txt on a CUDA machine.
+# Agent (Weeks 7-8):
 # langgraph==0.2.60
 # reportlab==4.2.5

@@ -1,0 +1,73 @@
+{
+  "source": "AI-assisted S5 drafts plus 25 new AI-assisted Marwan test cases",
+  "train": 300,
+  "val": 50,
+  "test": 50,
+  "exact_duplicate_inputs": 0,
+  "route_counts": {
+    "train": {
+      "agglomeration": 89,
+      "hors_agglomeration": 61,
+      "intersection": 112,
+      "zone_travaux": 33,
+      "autoroute": 5
+    },
+    "val": {
+      "agglomeration": 13,
+      "hors_agglomeration": 8,
+      "intersection": 24,
+      "zone_travaux": 5
+    },
+    "test": {
+      "agglomeration": 11,
+      "hors_agglomeration": 8,
+      "intersection": 18,
+      "zone_travaux": 4,
+      "autoroute": 2,
+      "inconnu": 7
+    }
+  },
+  "sign_counts": {
+    "train": {
+      "Limitation à 30 km/h": 28,
+      "Limitation à 50 km/h": 28,
+      "Limitation à 80 km/h": 28,
+      "Dépassement interdit": 28,
+      "Cédez le passage": 28,
+      "Stop": 28,
+      "Sens interdit": 28,
+      "Travaux": 28,
+      "Piétons (danger)": 28,
+      "Sens giratoire obligatoire": 28,
+      "None": 20
+    },
+    "val": {
+      "Limitation à 30 km/h": 4,
+      "Limitation à 50 km/h": 4,
+      "Limitation à 80 km/h": 4,
+      "Dépassement interdit": 4,
+      "Cédez le passage": 4,
+      "Stop": 5,
+      "Sens interdit": 5,
+      "Travaux": 5,
+      "Piétons (danger)": 5,
+      "Sens giratoire obligatoire": 5,
+      "None": 5
+    },
+    "test": {
+      "Limitation à 30 km/h": 4,
+      "Limitation à 50 km/h": 3,
+      "Limitation à 80 km/h": 5,
+      "Stop": 4,
+      "Cédez le passage": 5,
+      "Sens interdit": 3,
+      "Travaux": 4,
+      "Dépassement interdit": 4,
+      "Piétons (danger)": 3,
+      "Sens giratoire obligatoire": 3,
+      "None": 9,
+      "Limitation à 40 km/h": 2,
+      "Direction obligatoire à droite": 1
+    }
+  }
+}

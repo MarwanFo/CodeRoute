@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "method": "NF4 4-bit QLoRA, rank 8, alpha 16, bf16 compute",
+  "split": {
+    "train": 300,
+    "val": 50,
+    "test": 50
+  },
+  "test_source": "AI-assisted examples; test untouched during training and adapter selection",
+  "seed": 42,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.18067828863393515,
+      "val_loss": 0.017961607803385387
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.008974462531332392,
+      "val_loss": 0.005505622631344028
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.005477672154180861,
+      "val_loss": 0.00479018939030873
+    }
+  ],
+  "best_val_loss": 0.00479018939030873,
+  "few_shot": {
+    "examples": 50,
+    "json_schema_valid_rate": 0.8,
+    "slot_mean_f1": 0.34413893403399465,
+    "per_field": {
+      "panneau": 0.46,
+      "situation": 0.2826609648364529,
+      "type_de_route": 0.36,
+      "question": 0.27389477129952566
+    },
+    "panneau_macro_f1": 0.4263125763125763,
+    "type_de_route_macro_f1": 0.4259259259259259,
+    "all_four_exact_or_overlap": 0.0,
+    "seconds": 205.52569129999983
+  },
+  "qlora": {
+    "examples": 50,
+    "json_schema_valid_rate": 0.84,
+    "slot_mean_f1": 0.3435254949246172,
+    "per_field": {
+      "panneau": 0.42,
+      "situation": 0.2266359460155985,
+      "type_de_route": 0.52,
+      "question": 0.2074660336828702
+    },
+    "panneau_macro_f1": 0.4556776556776557,
+    "type_de_route_macro_f1": 0.46031746031746024,
+    "all_four_exact_or_overlap": 0.0,
+    "seconds": 332.46906910000007
+  },
+  "adapter_dir": "C:\\Users\\LENOVO\\Documents\\CodeRoute\\models\\adapters\\f5_s6_qlora",
+  "peak_gpu_gb": 2.66
+}

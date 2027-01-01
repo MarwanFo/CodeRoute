@@ -1,0 +1,7 @@
+# Install after the project's base requirements and a CUDA-enabled PyTorch build.
+# Tested on Windows with PyTorch 2.6.0+cu124 and an RTX 4070 Laptop GPU.
+transformers==4.57.6
+peft==0.18.0
+accelerate==1.16.0
+bitsandbytes==0.51.0
+huggingface-hub==0.36.2

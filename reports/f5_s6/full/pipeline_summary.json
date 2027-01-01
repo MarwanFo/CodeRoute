@@ -1,0 +1,36 @@
+{
+  "few_shot": {
+    "examples": 50,
+    "json_schema_valid_rate": 1.0,
+    "slot_mean_f1": 0.5220289387173301,
+    "per_field": {
+      "panneau": 0.98,
+      "situation": 0.358959898444984,
+      "type_de_route": 0.42,
+      "question": 0.3291558564243367
+    },
+    "panneau_macro_f1": 0.9874044084570401,
+    "type_de_route_macro_f1": 0.4422466422466422,
+    "all_four_exact_or_overlap": 0.0,
+    "raw_schema_valid_rate": 0.8,
+    "raw_json_syntax_valid_rate": 1.0
+  },
+  "qlora": {
+    "examples": 50,
+    "json_schema_valid_rate": 1.0,
+    "slot_mean_f1": 0.554834239653152,
+    "per_field": {
+      "panneau": 0.98,
+      "situation": 0.28737404125369376,
+      "type_de_route": 0.68,
+      "question": 0.27196291735891437
+    },
+    "panneau_macro_f1": 0.9874044084570401,
+    "type_de_route_macro_f1": 0.6968253968253969,
+    "all_four_exact_or_overlap": 0.0,
+    "raw_schema_valid_rate": 0.84,
+    "raw_json_syntax_valid_rate": 1.0
+  },
+  "slot_mean_f1_gain": 0.0328053009358219,
+  "evaluation_note": "Same deterministic schema guard for both models. This guard was finalized after inspecting the raw outputs on this test set, so these guarded scores are exploratory."
+}

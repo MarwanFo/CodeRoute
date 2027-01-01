@@ -13,6 +13,7 @@ models/*.pth
 models/*.bin
 models/*.safetensors
 models/adapters/
+reports/f5_s6/smoke/
 *.zip
 !data/splits/*.csv
 !data/metadata/*.csv
