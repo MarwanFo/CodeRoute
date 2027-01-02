@@ -444,11 +444,12 @@ def main() -> None:
                         unsafe_allow_html=True,
                     )
                 else:
+                    cited_documents = len({citation["doc_id"] for citation in rag_res.citations})
                     st.markdown(
                         f'<div class="cr-card">'
                         f'<div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.5rem;">'
                         f'<span class="cr-card-label" style="margin:0;">Réponse sourcée (F7)</span>'
-                        f'<span class="cr-badge cr-badge-score">{rag_ms:.0f} ms · {len(rag_res.citations)} source(s)</span>'
+                        f'<span class="cr-badge cr-badge-score">{rag_ms:.0f} ms · {cited_documents} document(s) cité(s)</span>'
                         f'</div>'
                         f'</div>',
                         unsafe_allow_html=True,

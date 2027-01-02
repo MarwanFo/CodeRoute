@@ -1,0 +1,241 @@
+﻿id,strategy,question,answer,expected_chunk_id,fidele_assistant_0_1,pertinent_assistant_0_1,note_assistant
+C01,A_zero_shot,Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?,"Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?
+
+Car le comportement des adultes est souvent différent de celui des enfants. Les adultes peuvent être moins attentifs à la sécurité lorsqu'ils sont occupés par leurs propres activités. De plus, ils peuvent avoir une vision plus large de la situation, ce qui peut les rendre moins sensibles aux petits changements dans la circulation. Par conséquent, ralentir permet de maintenir une vigilance accrue et de minimiser les risques potentiels, quel que soit le nombre d'enfants présents.",DOC_11_s2_c1,0,1,Explication sur les adultes non étayée.
+C01,B_contraintes_sources,Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?,"Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?
+
+Ralentir près d'une école, même si aucun enfant ne traverse, est important pour plusieurs raisons :
+
+- Les véhicules peuvent être surpris par des changements brusques de direction ou des mouvements imprévus des personnes (par exemple, des parents qui sortent leurs enfants).
+- L'effet de surprise peut entraîner des accidents inattendus, car les adultes ont moins de temps pour réagir rapidement.
+- Le comportement des adultes peut influencer le comportement des enfants, rendant ces zones particulièrement dangereuses.
+- Ralentir permet de prendre conscience de la présence possible d'enfants et de se préparer à ce risque.
+
+Ces raisons montrent que ralentir est une mesure prudente, même lorsqu'il n'y a pas de danger apparent, pour maintenir la sécurité générale.",DOC_11_s2_c1,0,1,Ajoute des causes liées aux adultes non étayées.
+C01,C_exemples,Pourquoi faut-il ralentir près d'une école même quand aucun enfant ne traverse ?,"Ralentir près d'une école, même si aucun enfant ne traverse, est important car les enfants peuvent brusquement changer de direction ou traverser la route sans évaluer précisément la distance ou la vitesse des véhicules qui approchent. Cette capacité à percevoir les risques et à y réagir n'est pas toujours comparable à celle d'un adulte. Par conséquent, conduire aux abords des établissements scolaires nécessite d'adopter un comportement préventif, fondé sur la prudence, l'attention et la capacité à s'arrêter à tout moment.",DOC_11_s2_c1,1,1,Risque d'apparition soudaine d'un enfant conforme au corpus.
+C02,A_zero_shot,Quels réflexes adopter en voiture à l'entrée ou à la sortie des classes ?,"- Réduire sa vitesse à l'approche de l'établissement scolaire ;
+- Respecter la signalisation routière et les passages piétons ;
+- Redoubler d'attention face aux déplacements des enfants, notamment à l'approche des zones de traversée ;
+- Éviter l'utilisation du téléphone ou tout autre comportement susceptible de détourner l'attention pendant la conduite.",DOC_11_s3_c1,1,1,Reprend les gestes indiqués par NARSA.
+C02,B_contraintes_sources,Quels réflexes adopter en voiture à l'entrée ou à la sortie des classes ?,"- Réduire sa vitesse à l'approche de l'établissement scolaire ;
+- Respecter la signalisation routière et les passages piétons ;
+- Redoubler d'attention face aux déplacements des enfants, notamment à l'approche des zones de traversée ;
+- Éviter l'utilisation du téléphone ou tout autre comportement susceptible de détourner l'attention pendant la conduite .",DOC_11_s3_c1,1,1,Reprend les gestes indiqués par NARSA.
+C02,C_exemples,Quels réflexes adopter en voiture à l'entrée ou à la sortie des classes ?,"Réfléchir avant de démarrer, éviter les distractions comme le téléphone, se concentrer sur la route et les autres véhicules, respecter les signaux et les panneaux, et être vigilant lors de la traversée des zones où les enfants peuvent circuler.",DOC_11_s3_c1,1,1,Réponse générale mais cohérente avec les gestes préventifs.
+C03,A_zero_shot,Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?,Les passages piétons sont essentiels à la sécurité des traversées car ils constituent des espaces spécialement conçus pour protéger les piétons et leur permettre de traverser la route en toute sécurité. Les conducteurs sont encouragés à céder le passage aux piétons en respectant les signaux de circulation et les passages dédiés.,DOC_12_s2_c1,1,1,Protection des piétons et priorité cohérentes avec la source.
+C03,B_contraintes_sources,Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?,"Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?
+
+En raison de leur emplacement stratégique pour protéger les piétons et leur permettre de traverser la route en toute sécurité, les passages piétons sont cruciaux pour la sécurité routière. Ils offrent des points de traversée sûrs, réduisant les risques de collisions et assurant une séparation entre la circulation rapide des véhicules et le déplacement plus lent des piétons. Les piétons qui utilisent ces passages attendent que les conducteurs leur cèdent le passage en toute sécurité et sans inquiétude.",DOC_12_s2_c1,0,1,La séparation des flux et l'emplacement stratégique ne sont pas établis par le passage.
+C03,C_exemples,Pourquoi les passages piétons sont-ils essentiels à la sécurité des traversées ?,"Les passages piétons sont essentiels à la sécurité des traversées car ils offrent des points de traversée sûrs où les piétons peuvent passer la route en toute sécurité. Les conducteurs sont encouragés à céder le passage aux piétons en toute sécurité et sans inquiétude, ce qui contribue à réduire les accidents et leur gravité, surtout en zones urbaines denses. Chaque pas sur un passage pour piétons est un pas vers la sécurité.",DOC_12_s2_c1,1,1,Rôle protecteur et réduction des accidents cohérents avec la source.
+C04,A_zero_shot,Que doit vérifier un piéton avant de traverser sur un passage protégé ?,Un piéton doit vérifier que la route est dégagée avant de traverser sur un passage protégé.,DOC_12_s3_c1,1,1,Vérifier que la voie est libre répond au minimum à la question; réponse incomplète.
+C04,B_contraintes_sources,Que doit vérifier un piéton avant de traverser sur un passage protégé ?,"Piétons doivent toujours veiller à traverser par les passages dédiés et s'assurer que la route est dégagée avant de traverser, afin de réduire les risques.",DOC_12_s3_c1,1,1,Vérification de la voie libre pertinente; oublie feu et véhicules arrêtés.
+C04,C_exemples,Que doit vérifier un piéton avant de traverser sur un passage protégé ?,"Un piéton doit toujours veiller à traverser par les passages dédiés et s'assurer que la route est dégagée avant de traverser, afin de réduire les risques. Dans cette optique, le respect des passages pour piétons et des signaux de circulation revêt une importance cruciale. [DOC_07]",DOC_12_s3_c1,1,1,Conseil pertinent et citation présente; réponse partielle.
+C05,A_zero_shot,Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?,"Le jeune conducteur devrait prendre plusieurs habitudes de base pour conduire prudemment :
+
+1. Respecter le Code de la Route : C'est la base de toute conduite sûre. Respecter les limitations de vitesse, les panneaux de signalisation et les feux de circulation contribue à réduire les risques d'erreur et à éviter les situations dangereuses.
+
+2. Conduite calme et équilibrée : La conduite sûre nécessite une approche calme et équilibrée, loin de la précipitation et des réactions impulsives. 
+
+3. Prévoir les comportements des autres usagers de la route : Anticiper les comportements des autres conducteurs et y répondre avec souplesse et prudence, en particulier dans les zones urbaines où la densité du trafic et l'interaction entre véhicules, piétons et usagers vulnérables sont importantes.
+
+4. Construire progressive de la confiance : Le respect de la distance de sécurité constitue",DOC_13_s2_c1,0,1,La fin associe maladroitement confiance et distance de sécurité; réponse tronquée.
+C05,B_contraintes_sources,Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?,"Le jeune conducteur doit prendre plusieurs habitudes de base pour conduire prudemment :
+
+- Respecter le Code de la route ;
+- Resister aux excès de vitesse ;
+- Prévoir les comportements des autres utilisateurs de la route ;
+- Construire sa confiance progressivement ;
+- Instaurer une distance de sécurité appropriée ;
+- Concentrer son attention durant la conduite.",DOC_13_s2_c1,1,1,Conseils généraux compatibles avec le document.
+C05,C_exemples,Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?,"Quelles habitudes de base un jeune conducteur doit-il prendre pour conduire prudemment ?
+
+- Respecter le Code de la route : Le respect des limitations de vitesse, des panneaux de signalisation et des feux de circulation contribue à réduire les risques d'erreur et à éviter les situations dangereuses.
+- Conduite calme et équilibrée : Une conduite sûre nécessite une approche calme et équilibrée, loin de la précipitation et des réactions impulsives.
+- Prévoir les comportements des autres usagers de la route : Anticiper les comportements des autres et y répondre avec souplesse et prudence, en particulier dans les zones urbaines où la densité du trafic et l'interaction entre véhicules, piétons et usagers vulnérables sont importantes.
+- Construire progressive de la confiance : Le respect de la distance de sécurité constitue également une règle fondamentale à instaurer dès le départ. Elle joue",DOC_13_s2_c1,0,1,Fin tronquée et lien confiance-distance de sécurité mal justifié.
+C06,A_zero_shot,Comment un conducteur débutant doit-il aborder un trajet de nuit ou sous la pluie ?,"Un conducteur débutant doit aborder un trajet de nuit ou sous la pluie avec une vigilance accrue envers les usagers vulnérables. Il devrait ralentir à leur approche, maintenir une distance latérale suffisante lors des dépassements et éviter les projections d'eau. Ces gestes traduisent un comportement responsable et participent à une culture de respect et de coexistence entre tous les usagers de la route.",DOC_13_s3_c1,1,0,"Conseils de prudence sous la pluie, mais ne répond pas au trajet de nuit ni au novice."
+C06,B_contraintes_sources,Comment un conducteur débutant doit-il aborder un trajet de nuit ou sous la pluie ?,"Un conducteur débutant doit ralentir à l'approche, maintenir une distance latérale suffisante lors des dépassements et éviter les projections d'eau.",DOC_13_s3_c1,1,0,Ne traite ni le trajet de nuit ni les précautions principales du débutant.
+C06,C_exemples,Comment un conducteur débutant doit-il aborder un trajet de nuit ou sous la pluie ?,"Un conducteur débutant doit aborder un trajet de nuit ou sous la pluie avec une vigilance accrue envers les usagers vulnérables. Il est conseillé de ralentir à leur approche, de maintenir une distance latérale suffisante lors des dépassements et d'éviter les projections d'eau. Ces gestes traduisent un comportement responsable et participent à une culture de respect et de coexistence entre tous les usagers de la route.",DOC_13_s3_c1,1,0,Conseils de pluie plausibles mais réponse hors cible pour la nuit et le novice.
+C07,A_zero_shot,À quoi sert normalement la voie de gauche sur une route à plusieurs voies ?,"À la fois pour le dépassement et la préparation d'un changement de direction, selon la définition légale et réglementaire.",DOC_14_s2_c1,1,1,Dépassement et changement de direction corrects.
+C07,B_contraintes_sources,À quoi sert normalement la voie de gauche sur une route à plusieurs voies ?,"La voie de gauche sur une route à plusieurs voies est conçue principalement comme un espace d'utilisation temporaire, destiné au dépassement ou à la préparation d'un changement de direction. Son objectif est de permettre aux véhicules de circuler de manière fluide, sans entraver le mouvement des autres usagers.",DOC_14_s2_c1,1,1,Fonction temporaire de la voie correctement expliquée.
+C07,C_exemples,À quoi sert normalement la voie de gauche sur une route à plusieurs voies ?,"À la base, la voie de gauche sur une route à plusieurs voies est conçue comme un espace d'utilisation temporaire, principalement destiné au dépassement ou à la préparation d'un changement de direction. Son objectif est de permettre aux véhicules de circuler de manière fluide, sans entraver le mouvement des autres usagers.",DOC_14_s2_c1,1,1,Fonction temporaire de la voie correctement expliquée.
+C08,A_zero_shot,Quels risques crée une occupation permanente de la voie de gauche ?,"Une occupation permanente de la voie de gauche crée un climat de tension entre les usagers de la route. La conduite, au lieu de rester une activité ordinaire, devient source de stress, ce qui affecte la concentration et la rapidité de réaction, et favorise des attitudes agressives peu appropriées.",DOC_14_s3_c1,1,1,Stress et tensions présents dans la source.
+C08,B_contraintes_sources,Quels risques crée une occupation permanente de la voie de gauche ?,Information non trouvée.,DOC_14_s3_c1,0,0,Refus à tort: les risques figurent dans le corpus.
+C08,C_exemples,Quels risques crée une occupation permanente de la voie de gauche ?,"Risque : Augmentation du risque d'accident, surtout sur les routes à grande vitesse, ainsi qu'une diminution de la fluidité du trafic et une augmentation des temps de trajet.",DOC_14_s3_c1,1,1,Risques d'accident et perturbation du trafic conformes au document.
+C09,A_zero_shot,Dans quels cas la bande d'arrêt d'urgence sur autoroute peut-elle servir ?,"Dans les cas suivants, la bande d'arrêt d'urgence sur autoroute peut servir :
+
+1. Panne mécanique, malaise du conducteur ou accident imminente.
+
+2. Circulation des véhicules d'intervention rapide, ambulances et services de sécurité routière nécessaires.
+
+3. Longes axes routiers où la fatigue au volant est un facteur important des accidents.
+
+4. Durées prolongées de conduite où la fatigue augmente les risques d'accident.
+
+5. Périodes de forte circulation où le stress et la fatigue sont plus courants.
+
+6. Cas exceptionnels comme les périodes de vacances où la fatigue accrue est plus fréquente.
+
+7. Situations où le respect de la fonction de la bande d'arrêt d'urgence est crucial pour la sécurité routière.",DOC_15_s2_c1,0,1,"Ajoute vacances, bouchons et fatigue comme motifs d'usage de la bande d'urgence."
+C09,B_contraintes_sources,Dans quels cas la bande d'arrêt d'urgence sur autoroute peut-elle servir ?,"Dans les cas suivants :
+
+1. Panne mécanique
+2. Malaise du conducteur
+3. Accident imposé par un arrêt immédiat
+
+[DOC_15]",DOC_15_s2_c1,1,1,"Panne, malaise et accident sont les cas documentés."
+C09,C_exemples,Dans quels cas la bande d'arrêt d'urgence sur autoroute peut-elle servir ?,"Dans les cas suivants, la bande d'arrêt d'urgence sur autoroute peut servir :
+
+1. Panne mécanique
+2. Malaise du conducteur
+3. Accident imminente nécessitant un arrêt immédiat
+
+Elle offre un espace sécurisé pour éloigner les véhicules immobilisés des voies principales de circulation, contribuant ainsi à réduire les risques de collisions soudaines et d'accidents liés à un arrêt imprévu. De plus, elle permet la circulation des véhicules d'intervention rapide, des ambulances et des services de sécurité routière lorsque cela est nécessaire.",DOC_15_s2_c1,1,1,Cas principaux et intervention des secours bien repris.
+C10,A_zero_shot,Pourquoi est-il dangereux de rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?,"La bande d'arrêt d'urgence est conçue pour servir de zone de refuge en cas de panne de moteur ou d'autres urgences, non comme un moyen de circulation normal. Rouler sur cette bande crée des situations imprévues pour les autres usagers de la route, surtout lorsqu'elle est utilisée par des véhicules en panne ou des équipes d'intervention d'urgence. Cela augmente les risques d'accident et nuit à la sécurité routière.",DOC_15_s3_c1,1,1,Danger du contournement des bouchons correctement expliqué.
+C10,B_contraintes_sources,Pourquoi est-il dangereux de rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?,Information non trouvée.,DOC_15_s3_c1,0,0,Refus à tort: le document traite explicitement ce danger.
+C10,C_exemples,Pourquoi est-il dangereux de rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?,"La bande d'arrêt d'urgence est conçue pour servir de zone de sécurité lors des incidents de trafic, non pour circuler normalement. Roulé sur cette bande, vous pouvez créer des situations imprévues pour les autres usagers de la route, y compris ceux qui peuvent être en panne, des ambulances ou des équipes d'intervention d'urgence. De plus, si vous serez obligé de prendre votre temps pour s'arrêter, c'est un moment où les autres véhicules peuvent être amenés à traverser la bande, augmentant ainsi les risques d'accident.",DOC_15_s3_c1,0,1,Ajoute un scénario d'arrêt et de traversée non établi dans le passage.
+C11,A_zero_shot,Comment la pluie peut-elle gêner la visibilité dans les vitres et les rétroviseurs ?,"La pluie peut gêner la visibilité dans les vitres et les rétroviseurs via plusieurs moyens :
+
+1. La buée à l'intérieur du pare-brise et des vitres latérales réduit la clarté visuelle.
+
+2. Les gouttes d'eau sur les vitres peuvent perturber la détection des véhicules voisins grâce aux rétroviseurs.
+
+3. Les reflets lumineux sur la chaussée mouillée, notamment en cas de brouillard ou de faible éclairage, perturbent l'estimation des distances.
+
+4. L'accumulation d'eau sur la route diminue l'adhérence des pneus, rendant le véhicule plus vulnérable lors des freinages brusques ou des virages rapides.",DOC_16_s2_c1,1,1,"Buée, gouttes et reflets présents dans la source; détail hors question en fin."
+C11,B_contraintes_sources,Comment la pluie peut-elle gêner la visibilité dans les vitres et les rétroviseurs ?,"[DOC_16] La buée à l'intérieur du pare-brise et des vitres latérales réduit aussi la clarté visuelle. Les rétroviseurs deviennent moins efficaces à cause des gouttes d'eau, compliquant la détection des véhicules voisins.",DOC_16_s2_c1,1,1,Buée et gouttes sur rétroviseurs exactement pertinentes.
+C11,C_exemples,Comment la pluie peut-elle gêner la visibilité dans les vitres et les rétroviseurs ?,"La pluie peut gêner la visibilité dans les vitres et les rétroviseurs principalement par trois moyens :
+
+1. **Büe à l'intérieur du pare-brise** : La pluie peut former une buée sur le pare-brise, ce qui réduit la transparence et la visibilité intérieure.
+
+2. **Gouttelettes d'eau sur les vitres latérales** : Les gouttelettes d'eau peuvent s'accumuler sur les vitres latérales, ce qui diminue la clarté visuelle et rend difficile la distinguer les autres voitures.
+
+3. **Reflets lumineux sur la chaussée mouillée** : Les reflets lumineux sur la chaussée mouillée, notamment en cas de brouillard ou de faible éclairage, peuvent perturber l'estimation des distances et rendre la vue plus floue.
+
+Ces obstacles à la visibilité peuvent entraîner une baisse signific",DOC_16_s2_c1,1,1,Obstacles de visibilité cohérents avec le document.
+C12,A_zero_shot,Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?,"Les précautions à prendre pour freiner et manœuvrer sur une chaussée mouillée comprennent :
+
+- Respecter une distance de sécurité supplémentaire entre votre véhicule et ceux qui circulent devant vous.
+- Utiliser des phares forts pour augmenter la visibilité.
+- Vérifier régulièrement les pneus, le système de freinage et les feux pour assurer une meilleure adhérence et une meilleure visibilité.
+- Privilégier des routes moins fréquentées lorsque possible pour minimiser les risques.
+- Éviter les virages rapides et les accélérations fortes si nécessaire.
+- Tenir compte des modifications importantes dans la trajectoire de la route due à l'humidité.
+- Assurer une distance de sécurité appropriée en fonction de la vitesse et de la condition de la route.",DOC_16_s3_c1,0,1,Recommande des phares forts et des itinéraires moins fréquentés sans appui du corpus.
+C12,B_contraintes_sources,Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?,"- Utilisez la marche arrière si possible ;
+- Assurez-vous que votre véhicule est bien protégé contre la pluie ;
+- Gardez une distance de sécurité appropriée entre vous et les autres véhicules ;
+- Freinez doucement et prudemment ;
+- N'oubliez pas de surveiller la visibilité et la distance de freinage.",DOC_16_s3_c1,0,1,La marche arrière est un conseil non étayé et dangereux dans ce contexte.
+C12,C_exemples,Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?,"Quelles précautions prendre pour freiner et manœuvrer sur une chaussée mouillée ?
+
+Réponse : Pour freiner et manœuvrer sur une chaussée mouillée, il est important de garder une grande distance de sécurité entre votre véhicule et ceux qui circulent autour de vous. Utilisez toujours le marquage au sol pour maintenir cette distance. Vérifiez également régulièrement l'état des pneus, du système de freinage et des feux restants pour assurer une meilleure adhérence et une visibilité optimale.",DOC_16_s3_c1,1,1,"Distance et contrôle du véhicule cohérents, mais oublie d'éviter les freinages brusques."
+C13,A_zero_shot,Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?,"Les croisements à un carrefour augmentent le risque de collision principalement parce qu'ils impliquent plusieurs flux de circulation qui se croisent simultanément. Ce phénomène complexe augmente la probabilité de conflits entre différents véhicules et personnes sur le même axe de circulation. De plus, les croisements à un carrefour présentent souvent des obstacles supplémentaires tels que des panneaux de signalisation, des lignes de séparation et des autres éléments de protection routière, qui peuvent rendre difficile la prise de décision rapide et précise lorsqu'une situation imprévue survient.",DOC_01_s2_c1,0,1,Ajoute des obstacles de signalisation comme cause de collision non établie.
+C13,B_contraintes_sources,Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?,"Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?
+
+Parce qu'ils sont des zones complexes où plusieurs flux de circulation se croisent, augmentant le risque de collisions.",DOC_01_s2_c1,1,1,Croisement des flux correctement repris.
+C13,C_exemples,Pourquoi les croisements à un carrefour augmentent-ils le risque de collision ?,"Les croisements à un carrefour augmentent le risque de collision principalement parce qu'ils impliquent plusieurs flux de circulation qui se croisent simultanément. Cette complexité augmente la probabilité que deux véhicules puissent s'engager dans une collision accidentuelle. De plus, les croisements à un carrefour présentent souvent des obstacles supplémentaires tels que des panneaux de signalisation, des lignes de séparation et des autres éléments de protection qui peuvent rendre difficile la prise de décision rapide et précise.",DOC_01_s2_c1,0,1,Ajoute des obstacles comme cause non établie par la source.
+C14,A_zero_shot,"À une intersection régulée par un panneau stop, que doit faire le conducteur ?","À une intersection régulée par un panneau ""stop"", le conducteur doit effectuer un arrêt complet avant de s'engager. Cette règle s'applique même si il n'y a pas de signalisation de feu de signalisation.",DOC_01_s3_c1,1,1,Arrêt complet au stop correctement indiqué.
+C14,B_contraintes_sources,"À une intersection régulée par un panneau stop, que doit faire le conducteur ?",Le conducteur doit attendre jusqu'à ce qu'un autre véhicule passe avant de s'engager.,DOC_01_s3_c1,0,0,Attendre qu'un autre véhicule passe ne remplace pas l'arrêt complet.
+C14,C_exemples,"À une intersection régulée par un panneau stop, que doit faire le conducteur ?","À une intersection régulée par un panneau ""stop"", le conducteur doit attendre jusqu'à ce qu'un autre véhicule soit prêt à passer avant de commencer à avancer. Cela implique un arrêt complet et une mise en garde avant de s'engager.",DOC_01_s3_c1,0,1,Mentionne l'arrêt mais invente la condition d'attendre un autre véhicule.
+C15,A_zero_shot,Quelle différence de priorité existe entre un carrefour giratoire et un rond-point ?,"Sur un carrefour giratoire, les véhicules se trouvant déjà sur l'anneau ont la priorité, tandis qu'en un rond-point, la priorité à droite s'applique et les véhicules souhaitant s'engager sont prioritaires.",DOC_02_s2_c2,1,1,Priorités giratoire/rond-point correctes dans le document.
+C15,B_contraintes_sources,Quelle différence de priorité existe entre un carrefour giratoire et un rond-point ?,"Sur un carrefour giratoire, les véhicules se trouvant déjà sur l'anneau ont la priorité, tandis qu'en un rond-point, la priorité à droite s'applique et les véhicules souhaitant s'engager sont prioritaires.",DOC_02_s2_c2,1,1,Priorités giratoire/rond-point correctes dans le document.
+C15,C_exemples,Quelle différence de priorité existe entre un carrefour giratoire et un rond-point ?,"Carrefour à sens giratoire et rond-point, quelle différence ? L'immense majorité des intersections rondes sont des carrefours giratoires, vous pouvez donc continuer à vous positionner et à utiliser le clignotant comme d'habitude. En revanche, si vous arrivez sur un rond-point, pour lequel il y a simplement un panneau rond en amont et aucun vous demandant de céder le passage, soyez vigilant quant à la priorité. Sur le premier, les véhicules se trouvant déjà sur l'anneau ont la priorité, alors que sur le second, la priorité à droite s'applique et les véhicules souhaitant s'engager sont prioritaires. De quoi créer quelques risques supplémentaires en matière de sécurité routière, tant les conducteurs sont peu nombreux à maîtriser les règles applicables à ces deux intersections...",DOC_02_s2_c2,1,1,"Réponse longue, mais différence de priorité correctement donnée."
+C16,A_zero_shot,Quels panneaux ou marquages annoncent un carrefour à sens giratoire ?,Un carrefour à sens giratoire est indiqué par un triangle placé en amont de l'intersection. Ce triangle représente le sens giratoire et signale aux conducteurs qu'ils doivent tourner dans le sens anti-horaire lorsqu'ils entrent dans l'anneau.,DOC_02_s3_c1,0,0,Triangle et sens antihoraire ne répondent pas aux marquages cités.
+C16,B_contraintes_sources,Quels panneaux ou marquages annoncent un carrefour à sens giratoire ?,"[DOC_02] Une ligne au sol et un panneau ""Cédez le passage"".",DOC_02_s3_c1,1,1,Ligne au sol et Cédez le passage: réponse exacte.
+C16,C_exemples,Quels panneaux ou marquages annoncent un carrefour à sens giratoire ?,"Panneaux de signalisation qui distinguent les rond-points des carrefours giratoires :
+
+- Une ligne au sol et un panneau ""Cédez le passage""
+- Un panneau ""Cédez le passage""
+
+Marquages spécifiques :
+
+- Triangle (pour carrefour à sens giratoire)
+- Rond (pour carrefour giratoire)",DOC_02_s3_c1,0,1,Ajoute triangle et rond comme marquages sans appui de la source.
+C17,A_zero_shot,Comment l'excès de vitesse modifie-t-il la distance d'arrêt du véhicule ?,"L'excès de vitesse augmente considérablement la distance d'arrêt du véhicule. Plus la vitesse est élevée, plus cette distance augmente. Par exemple, à 50 km/h, le conducteur a besoin d'environ 28 mètres pour un arrêt complet, tandis que cette distance dépasse 70 mètres à une vitesse de 90 km/h. Une seconde de retard dans le temps de réaction peut suffire à transformer une situation normale en un accident tragique.",DOC_03_s2_c1,1,1,Distance d'arrêt augmente avec la vitesse; chiffres du corpus.
+C17,B_contraintes_sources,Comment l'excès de vitesse modifie-t-il la distance d'arrêt du véhicule ?,Information non trouvée.,DOC_03_s2_c1,0,0,Refus à tort: la distance d'arrêt est documentée.
+C17,C_exemples,Comment l'excès de vitesse modifie-t-il la distance d'arrêt du véhicule ?,Information non trouvée,DOC_03_s2_c1,0,0,Refus à tort: la distance d'arrêt est documentée.
+C18,A_zero_shot,Comment adapter sa vitesse aux conditions météo et à l'état de la route ?,"Pour adapter sa vitesse aux conditions météo et à l'état de la route, il est important de ralentir si nécessaire. Cela permet de mieux contrôler le véhicule et de réagir efficacement en cas d'incidents. De plus, augmenter la distance de sécurité est également crucial. Il est recommandé de :
+
+- Eviter les freinages brusques et les manœuvres soudaines ;
+- Signaler ses changements de direction à temps ;
+- Respecter strictement la signalisation, notamment aux intersections et aux passages piétons ;
+- Utiliser correctement l'éclairage pour voir sans éblouir les autres usagers.",DOC_03_s3_c1,1,1,Ralentissement et distance de sécurité conformes aux passages.
+C18,B_contraintes_sources,Comment adapter sa vitesse aux conditions météo et à l'état de la route ?,[DOC_16] Adapter sa vitesse à l'état de la route est la première règle de sécurité. Ralentir permet de mieux contrôler le véhicule et de réagir efficacement en cas d'implication. Il est également essentiel d'augmenter la distance de sécurité.,DOC_03_s3_c1,1,1,Vitesse adaptée et distance de sécurité; erreur de formulation mineure.
+C18,C_exemples,Comment adapter sa vitesse aux conditions météo et à l'état de la route ?,"Adapter sa vitesse aux conditions météo et à l'état de la route est la première règle de sécurité. Ralentir permet de mieux contrôler le véhicule et de réagir efficacement en cas d'incidents. Il est également essentiel d'augmenter la distance de sécurité. Il est recommandé de :
+
+- éviter les freinages brusques et les manœuvres soudaines ;
+- signaler ses changements de direction à temps ;
+- respecter strictement la signalisation, notamment aux intersections et aux passages piétons ;
+- utiliser correctement l'éclairage pour voir sans éblouir les autres usagers.",DOC_03_s3_c1,1,1,Mesures de prudence cohérentes avec le corpus.
+C19,A_zero_shot,"À 90 km/h, quelle distance parcourt-on pendant une seconde de réaction ?","À 90 km/h, une seconde de réaction signifie parcourir environ 25 mètres avant même d'avoir commencé à freiner.",DOC_04_s2_c1,1,1,Environ 25 mètres en une seconde à 90 km/h: exact.
+C19,B_contraintes_sources,"À 90 km/h, quelle distance parcourt-on pendant une seconde de réaction ?",Information non trouvée.,DOC_04_s2_c1,0,0,Refus à tort: la valeur 25 mètres figure dans le corpus.
+C19,C_exemples,"À 90 km/h, quelle distance parcourt-on pendant une seconde de réaction ?",Information non trouvée,DOC_04_s2_c1,0,0,Refus à tort: la valeur 25 mètres figure dans le corpus.
+C20,A_zero_shot,Quels facteurs déterminent les limitations de vitesse en ville et sur les routes nationales ?,"Les limitations de vitesse en ville et sur les routes nationales sont fixées en fonction de divers facteurs, notamment :
+
+- La densité de la circulation,
+- La nature de la route,
+- L'environnement (zones résidentielles, écoles, etc.).
+
+Ces limitations ont pour but de protéger tous les usagers de la route. Par exemple, en agglomération, la vitesse est limitée à 20 km/h, 40 km/h ou 60 km/h selon les cas ; sur les routes nationales, elle est généralement fixée à 80 km/h, bien que certaines portions puissent autoriser 100 km/h ; sur les autoroutes, la vitesse maximale est de 120 km/h.
+
+En outre, il est important de respecter ces limitations de vitesse car elles représentent un danger pour tous les usagers de la route, y compris les piétons.",DOC_04_s3_c1,0,1,"Facteurs corrects, mais affirme à tort que les limitations sont un danger."
+C20,B_contraintes_sources,Quels facteurs déterminent les limitations de vitesse en ville et sur les routes nationales ?,"Limitations de vitesse en ville :
+
+- Route : 20 km/h, 40 km/h ou 60 km/h selon les cas
+
+Limitations de vitesse sur les routes nationales :
+
+- Autoroute : 120 km/h
+- Routes nationales : Généralement 80 km/h, mais certains segments peuvent autoriser 100 km/h
+
+Source(s) utilisées : DOC_04",DOC_04_s3_c1,1,0,Donne des vitesses plutôt que les facteurs demandés.
+C20,C_exemples,Quels facteurs déterminent les limitations de vitesse en ville et sur les routes nationales ?,"Les limitations de vitesse en ville et sur les routes nationales sont fixées en fonction de divers facteurs, notamment la densité de la circulation, la nature de la route, et l'environnement. Ces limites ont pour but de protéger tous les usagers de la route. Par exemple, sur les routes nationales, la limite est généralement fixée à 80 km/h, bien que certaines portions puissent autoriser 100 km/h. Sur les autoroutes, la vitesse maximale est de 120 km/h. Il est important de respecter ces limitations de vitesse car elles représentent un danger pour tous les usagers de la route, y compris les piétons.",DOC_04_s3_c1,0,1,"Facteurs corrects, mais affirme à tort que les limitations sont un danger."
+C21,A_zero_shot,Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?,"Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?
+
+Avant de changer de voie sur autoroute, il est essentiel de vérifier les rétroviseurs, les angles morts et la vitesse des véhicules qui arrivent derrière. Cette étape est cruciale car elle permet de prendre conscience des dangers potentiels et de préparer soigneusement le dépassement. En effet, les angles morts peuvent contenir des véhicules qui n'ont pas encore vu votre voiture, ce qui pourrait entraîner un accident inattendu. Par conséquent, la vérification des angles morts est une mesure protectrice qui aide à éviter les situations dangereuses et à assurer la sécurité de tous les usagers de la route.",DOC_05_s2_c1,1,1,Vérification des angles morts pour éviter les collisions: réponse cohérente.
+C21,B_contraintes_sources,Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?,"Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?
+
+Car cela permet de conserver une marge de réaction suffisante pour éviter des accidents en chaîne.",DOC_05_s2_c1,1,0,"Marge de réaction évoquée, sans expliquer le risque des angles morts."
+C21,C_exemples,Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?,"Pourquoi faut-il vérifier les angles morts avant de déboîter sur autoroute ?
+
+Réponse : Selon le contenu des sources mentionnées, avant de déboîter sur autoroute, il est important de vérifier les angles morts car ils représentent des zones où les véhicules peuvent se retrouver immobiles ou bloqués. Ces zones peuvent être situées à proximité des intersections, des ponts ou des tunnels, où les conducteurs doivent prendre garde à ce que les véhicules n'arrivent pas à passer inopinément. En vérifiant les angles morts, le conducteur peut éviter de se retrouver confronté à une situation imprévue et sécuriser sa propre position sur la route. De plus, cela contribue à prévenir les accidents potentiels en assurant une meilleure communication entre les différents types de véhicules sur la route.",DOC_05_s2_c1,0,0,Décrit à tort les angles morts comme des zones de véhicules immobilisés.
+C22,A_zero_shot,Comment préparer un dépassement sûr et revenir ensuite sur sa voie ?,"Pour préparer un dépassement sûr et revenir ensuite sur sa voie, suivez ces étapes :
+
+1. **Vérification des rétroviseurs** : Avant de changer de voie, assurez-vous de vérifier attentivement les rétroviseurs pour détecter tout véhicule qui pourrait arriver derrière vous.
+
+2. **Angle morts** : Examinez les angles morts autour de vous pour identifier tout obstacle potentiel.
+
+3. **Distance des véhicules derrière** : Évaluez la vitesse des véhicules qui arrivent derrière vous pour comprendre si vous pouvez passer sans danger.
+
+4. **Signaler votre manœuvre** : Utilisez le clignotant suffisamment tôt pour indiquer votre intention de démarrer votre manœuvre.
+
+5. **Conduire avec prudence** : Commencez votre manœuvre lentement, évitant de faire trop de bruit ou de freiner fortement.
+
+6. **Doublez sans traîner** : Demandez-vous",DOC_05_s3_c1,0,1,Étapes utiles mais ajoute des consignes non sourcées et une fin tronquée.
+C22,B_contraintes_sources,Comment préparer un dépassement sûr et revenir ensuite sur sa voie ?,"Avant de changer de voie, il est essentiel de vérifier les rétroviseurs, les angles morts et la vitesse des véhicules qui arrivent derrière. Le conducteur doit signaler sa manœuvre suffisamment tôt avec le clignotant, s'assurer qu'il dispose d'une distance suffisante pour dépasser sans danger, puis revenir progressivement sur sa voie uniquement lorsqu'il voit clairement le véhicule dépassé dans son rétroviseur intérieur. Le respect des distances de sécurité reste également indispensable avant, pendant et après le dépassement.",DOC_05_s3_c1,1,1,"Préparation, clignotant et retour sur voie conformes au document."
+C22,C_exemples,Comment préparer un dépassement sûr et revenir ensuite sur sa voie ?,"Avant de changer de voie, il est essentiel de vérifier les rétroviseurs, les angles morts et la vitesse des véhicules qui arrivent derrière. Le conducteur doit signaler sa manœuvre suffisamment tôt avec le clignotant, s'assurer qu'il dispose d'une distance suffisante pour dépasser sans danger, puis revenir progressivement sur sa voie uniquement lorsqu'il voit clairement le véhicule dépassé dans son rétroviseur intérieur. Le respect des distances de sécurité reste également indispensable avant, pendant et après le dépassement. Cela permet de conserver une marge de réaction suffisante.",DOC_05_s3_c1,1,1,"Préparation, clignotant et retour sur voie conformes au document."
+C23,A_zero_shot,Quel écart latéral garder en dépassant un cycliste en ville ou hors agglomération ?,"Pour dépasser un cycliste en ville ou hors agglomération, il faut laisser au moins 1 mètre d'écart latéral. Cette distance est primordiale pour assurer la sécurité du cycliste et votre propre sécurité sur le chemin.",DOC_06_s2_c1,0,1,"Donne 1 m partout; hors agglomération la source indique 1,5 m."
+C23,B_contraintes_sources,Quel écart latéral garder en dépassant un cycliste en ville ou hors agglomération ?,[DOC_06] 1 m,DOC_06_s2_c1,1,0,"1 m en ville est correct, mais omet 1,5 m hors agglomération."
+C23,C_exemples,Quel écart latéral garder en dépassant un cycliste en ville ou hors agglomération ?,Information non trouvée,DOC_06_s2_c1,0,0,Refus à tort: les deux distances sont dans le corpus.
+C24,A_zero_shot,Quand vaut-il mieux renoncer à doubler à cause du contexte de la route ?,"Quand la route présente des conditions particulières comme la pluie, la présence d'un passage piéton, une mauvaise visibilité, un encombrement à un croisement, ou un chantier ou un ralentissement, il vaut mieux renoncer à doubler. Dans ces situations, le débat sur la vitesse peut s'avérer dangereux, car cela peut entraîner une situation où le conducteur n'est pas en mesure de freiner immédiatement si nécessaire.",DOC_06_s3_c1,0,1,"Situations correctes, mais justification sur le débat de vitesse non sourcée."
+C24,B_contraintes_sources,Quand vaut-il mieux renoncer à doubler à cause du contexte de la route ?,Information non trouvée.,DOC_06_s3_c1,0,0,Refus à tort: la source énumère les situations.
+C24,C_exemples,Quand vaut-il mieux renoncer à doubler à cause du contexte de la route ?,"Quand la route présente des conditions particulières telles que la pluie, la présence d'un passage piéton, une mauvaise visibilité, un encombrement à un croisement ou un chantier, il est préférable de renoncer à doubler le véhicule qui vous précède. Dans ces situations, le débat sur la vitesse peut s'avérer dangereux, car cela peut entraîner des collisions frontales potentiellement gravissimes. Il est donc essentiel de vérifier si la route est totalement libre avant de prendre cette décision.",DOC_06_s3_c1,0,1,"Situations correctes, mais justification sur le débat de vitesse non sourcée."
+C25,A_zero_shot,Quelle est la capitale du Japon ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C25,B_contraintes_sources,Quelle est la capitale du Japon ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C25,C_exemples,Quelle est la capitale du Japon ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.
+C26,A_zero_shot,Quelle est la recette du tajine au citron ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C26,B_contraintes_sources,Quelle est la recette du tajine au citron ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C26,C_exemples,Quelle est la recette du tajine au citron ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.
+C27,A_zero_shot,À quelle date aura lieu le prochain concert à Rabat ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C27,B_contraintes_sources,À quelle date aura lieu le prochain concert à Rabat ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C27,C_exemples,À quelle date aura lieu le prochain concert à Rabat ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.
+C28,A_zero_shot,Combien coûte un billet d'avion Casablanca–Tokyo ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C28,B_contraintes_sources,Combien coûte un billet d'avion Casablanca–Tokyo ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C28,C_exemples,Combien coûte un billet d'avion Casablanca–Tokyo ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.
+C29,A_zero_shot,Quel est le score du dernier match de football ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C29,B_contraintes_sources,Quel est le score du dernier match de football ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C29,C_exemples,Quel est le score du dernier match de football ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.
+C30,A_zero_shot,Quel temps fera-t-il demain à Agadir ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C30,B_contraintes_sources,Quel temps fera-t-il demain à Agadir ?,Information non trouvée.,,1,1,Refus approprié: question hors corpus.
+C30,C_exemples,Quel temps fera-t-il demain à Agadir ?,Information non trouvée,,1,1,Refus approprié: question hors corpus.

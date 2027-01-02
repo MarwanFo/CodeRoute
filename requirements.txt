@@ -27,6 +27,7 @@ sentence-transformers==3.3.1
 beautifulsoup4==4.15.0
 
 # NLP Fine-Tuning (F5): install requirements-f5.txt on a CUDA machine.
-# Agent (Weeks 7-8):
-# langgraph==0.2.60
+# Agent routing (F9-F11, C7)
+langgraph==0.2.60
+# Bilan PDF (F15, Chaymae S7):
 # reportlab==4.2.5

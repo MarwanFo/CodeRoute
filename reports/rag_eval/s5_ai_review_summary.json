@@ -1,0 +1,34 @@
+{
+  "reviewer": "AI-assisted independent review",
+  "prompt_review": {
+    "A_zero_shot": {
+      "covered_questions": 24,
+      "fidele_covered": 14,
+      "pertinent_covered": 22,
+      "appropriate_refusals_out_of_corpus": 6
+    },
+    "B_contraintes_sources": {
+      "covered_questions": 24,
+      "fidele_covered": 15,
+      "pertinent_covered": 14,
+      "appropriate_refusals_out_of_corpus": 6
+    },
+    "C_exemples": {
+      "covered_questions": 24,
+      "fidele_covered": 13,
+      "pertinent_covered": 19,
+      "appropriate_refusals_out_of_corpus": 6
+    }
+  },
+  "rag_20_review": {
+    "answers": 20,
+    "pertinent": 13,
+    "fidele_with_intact_text": 11,
+    "citations_verified": 20
+  },
+  "f5_test_examples": {
+    "count": 25,
+    "source": "finetune/test_25_assistant_draft.jsonl",
+    "schema_valid": true
+  }
+}

@@ -10,7 +10,6 @@ is silently substituted. Results are machine measurements only until reviewed.
 from __future__ import annotations
 
 import argparse
-import csv
 import json
 import re
 import sys
@@ -21,6 +20,11 @@ import requests
 
 HERE = Path(__file__).resolve().parent
 NOT_FOUND = "Information non trouvée"
+
+try:
+    from .review_sheet import write_review_sheet
+except ImportError:  # direct script or importlib execution
+    from review_sheet import write_review_sheet
 
 STRATEGIES = {
     "A_zero_shot": (
@@ -114,18 +118,13 @@ def main() -> None:
             })
             print(q["id"], strategy, "done", flush=True)
 
+    if not write_review_sheet(rows, HERE / "review_90.csv"):
+        print("Preserved existing human review in review_90.csv", flush=True)
+
     results_path = HERE / "prompt_results.jsonl"
     with results_path.open("w", encoding="utf-8") as file:
         for row in rows:
             file.write(json.dumps(row, ensure_ascii=False) + "\n")
-
-    with (HERE / "review_90.csv").open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=["id", "strategy", "question", "answer", "expected_chunk_id",
-                                                  "retrieved_chunk_ids", "cited_doc_ids", "fidele_0_1", "pertinent_0_1", "note_chaymae"])
-        writer.writeheader()
-        for row in rows:
-            writer.writerow({key: " | ".join(row[key]) if isinstance(row.get(key), list) else row.get(key, "")
-                             for key in writer.fieldnames})
 
     summary = {
         "model": args.ollama_model,

@@ -10,7 +10,7 @@ Results are written beside this script and can be resumed safely.
 from __future__ import annotations
 
 import argparse
-import csv
+import hashlib
 import importlib.util
 import json
 import re
@@ -20,6 +20,15 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 MODEL = "Qwen/Qwen2.5-1.5B-Instruct"
+
+try:
+    from .review_sheet import write_review_sheet
+except ImportError:  # direct script execution
+    from review_sheet import write_review_sheet
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
 def load_definitions(path: Path):
@@ -72,7 +81,7 @@ def main() -> None:
     tokenizer = AutoTokenizer.from_pretrained(MODEL, local_files_only=True)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model = AutoModelForCausalLM.from_pretrained(
-        MODEL, local_files_only=True, torch_dtype=torch.float16 if device.type == "cuda" else torch.float32
+        MODEL, local_files_only=True, dtype=torch.float16 if device.type == "cuda" else torch.float32
     ).to(device)
     model.eval()
     retriever = RuleRetriever()
@@ -98,7 +107,8 @@ def main() -> None:
             ).to(device)
             t0 = time.perf_counter()
             with torch.inference_mode():
-                output_ids = model.generate(input_ids, max_new_tokens=args.max_new_tokens, do_sample=False,
+                output_ids = model.generate(input_ids, attention_mask=torch.ones_like(input_ids),
+                                            max_new_tokens=args.max_new_tokens, do_sample=False,
                                             pad_token_id=tokenizer.eos_token_id)
             answer = tokenizer.decode(output_ids[0, input_ids.shape[1]:], skip_special_tokens=True).strip()
             cited = re.findall(r"\[([A-Z][A-Z0-9_]*)\]", answer)
@@ -120,16 +130,12 @@ def main() -> None:
     if len(rows) != 90 or len({(r["id"], r["strategy"]) for r in rows}) != 90:
         print(f"Partial run: {len(rows)}/90 results", flush=True)
         return
-    fieldnames = ["id", "strategy", "question", "answer", "expected_chunk_id", "retrieved_chunk_ids",
-                  "cited_doc_ids", "fidele_0_1", "pertinent_0_1", "note_chaymae"]
-    with (HERE / "review_90.csv").open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=fieldnames)
-        writer.writeheader()
-        for row in rows:
-            writer.writerow({key: " | ".join(row[key]) if isinstance(row.get(key), list) else row.get(key, "")
-                             for key in fieldnames})
+    if not write_review_sheet(rows, HERE / "review_90.csv"):
+        print("Preserved existing human review in review_90.csv", flush=True)
     summary = {"model": MODEL, "questions": 30, "strategies": list(definitions.STRATEGIES),
                "same_top_5_for_each_strategy": True, "temperature": 0,
+               "questions_sha256": sha256(definitions_dir / "questions_30.jsonl"),
+               "index_sha256": sha256(project_root / "data" / "rag_index" / "faiss.index"),
                "human_fidelity_review": "pending", "metrics": {}}
     for strategy in definitions.STRATEGIES:
         subset = [row for row in rows if row["strategy"] == strategy]

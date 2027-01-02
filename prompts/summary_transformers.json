@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "questions": 30,
+  "strategies": [
+    "A_zero_shot",
+    "B_contraintes_sources",
+    "C_exemples"
+  ],
+  "same_top_5_for_each_strategy": true,
+  "temperature": 0,
+  "questions_sha256": "1979ee5476148751589b8e570d9d1669fef37fc905ba4791753d4d1a7998bceb",
+  "index_sha256": "9eede3ed247d608da4bac47a77c7d4885128678dc09c212895e398ff58c98f5e",
+  "human_fidelity_review": "pending",
+  "metrics": {
+    "A_zero_shot": {
+      "valid_citation_rate_on_in_corpus": 0.0,
+      "abstention_rate_on_out_of_corpus": 1.0,
+      "mean_latency_ms": 3472,
+      "fidelity_rate": null
+    },
+    "B_contraintes_sources": {
+      "valid_citation_rate_on_in_corpus": 0.20833333333333334,
+      "abstention_rate_on_out_of_corpus": 1.0,
+      "mean_latency_ms": 1911,
+      "fidelity_rate": null
+    },
+    "C_exemples": {
+      "valid_citation_rate_on_in_corpus": 0.041666666666666664,
+      "abstention_rate_on_out_of_corpus": 1.0,
+      "mean_latency_ms": 3290,
+      "fidelity_rate": null
+    }
+  }
+}

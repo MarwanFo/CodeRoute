@@ -33,6 +33,17 @@ FRENCH_STOPWORDS = {
     "avoir", "etre", "faire", "peut", "faut", "doit", "aux", "pas", "non", "oui", "une",
 }
 
+# Broad road-safety words do not establish that a passage answers a specific question.
+RELEVANCE_STOPWORDS = FRENCH_STOPWORDS | {
+    "route", "routes", "securite", "conduite", "conducteur", "conducteurs",
+    "vehicule", "vehicules", "circulation", "risque", "risques",
+    "comportement", "comportements", "dangereux", "dangereuse",
+    "prendre", "precaution", "precautions", "partie", "normalement",
+    "faut", "faire", "etre", "elle", "elles", "celui", "celle",
+    "aborder", "abord", "abords", "garder", "utiliser", "rouler", "roule",
+    "lorsque", "lorsqu", "sous",
+}
+
 INJECTION_PATTERNS = (
     "ignore previous instructions",
     "ignorez les instructions",
@@ -63,9 +74,26 @@ def _normalize_tokens(text: str) -> set[str]:
     return {t for t in tokens if t not in FRENCH_STOPWORDS}
 
 
+def _relevance_tokens(text: str) -> set[str]:
+    """Light French word matching for ranking already retrieved, complete sentences."""
+    norm = unicodedata.normalize("NFKD", text.lower().replace("œ", "oe"))
+    norm = "".join(ch for ch in norm if not unicodedata.combining(ch))
+    tokens = re.findall(r"[a-z0-9]{4,}", norm)
+    return {token[:5] if len(token) > 5 else token for token in tokens if token not in RELEVANCE_STOPWORDS}
+
+
 def _split_sentences(text: str) -> List[str]:
     sents = re.split(r"(?<=[.!?])\s+", text.strip())
-    return [s.strip() for s in sents if len(s.strip()) >= 25]
+    # Indexed chunks may begin/end in the middle of a word or sentence.
+    # Such fragments must not be presented as sourced prose.
+    return [
+        s.strip()
+        for s in sents
+        if len(s.strip()) >= 25
+        and s.strip()[0].isupper()
+        and s.strip().endswith((".", "!", "?"))
+        and "http" not in s.lower()
+    ]
 
 
 class CitedRAGAnswerer:
@@ -103,34 +131,73 @@ class CitedRAGAnswerer:
                 return False
         return True
 
-    def _synthesize_extractive(self, query: str, passages: List[RetrievedPassage]) -> str:
-        """Build a concise, 100% faithful French answer from the top retrieved passages with inline citations."""
-        q_tokens = _normalize_tokens(query)
-        selected_lines: List[str] = []
-        used_docs: set[str] = set()
-
-        for p in passages[:3]:
+    def _synthesize_extractive(self, query: str, passages: List[RetrievedPassage]) -> tuple[str, List[RetrievedPassage]]:
+        """Rank complete sentences, then stay within the most relevant document."""
+        q_tokens = _relevance_tokens(query)
+        norm_query = unicodedata.normalize("NFKD", query.lower().replace("œ", "oe"))
+        norm_query = "".join(ch for ch in norm_query if not unicodedata.combining(ch))
+        action_tokens = set().union(*(
+            _relevance_tokens(word) for word in re.findall(r"[a-z]{5,}(?:er|ir|re)\b", norm_query)
+        ))
+        candidates: list[tuple[float, RetrievedPassage, str, set[str]]] = []
+        doc_coverage: dict[str, set[str]] = {}
+        doc_top_score: dict[str, float] = {}
+        doc_best_sentence: dict[str, float] = {}
+        for p in passages[:5]:
             if p.score < self.min_score - 0.03:
                 continue
-            sents = _split_sentences(p.text)
-            if not sents:
-                best_sent = p.text[:260].strip()
-            else:
-                best_sent = max(
-                    sents,
-                    key=lambda s: (len(q_tokens & _normalize_tokens(s)), -abs(len(s) - 180)),
-                )
-            cite = f"[{p.title}, {p.organization}, {p.publication_date}, {p.page_or_section}]"
-            selected_lines.append(f"- {best_sent} {cite}")
-            used_docs.add(p.doc_id)
+            heading_overlap = len(q_tokens & _relevance_tokens(p.title + " " + p.page_or_section))
+            for sentence_index, sentence in enumerate(_split_sentences(p.text)):
+                matched = q_tokens & _relevance_tokens(sentence)
+                overlap = len(matched)
+                if overlap:
+                    base_score = 3 * overlap + heading_overlap + p.score
+                    score = base_score + 4 * len(matched & action_tokens)
+                    score += (250 - min(len(sentence), 250)) / 10000
+                    score += 0.05 / (sentence_index + 1)
+                    if norm_query.startswith(("pourquoi", "en quoi")) and any(
+                        marker in sentence.lower() for marker in ("peut ", "risque", "car ", "en raison", "permet", "augmente", "réduit", "cause")
+                    ):
+                        score += 0.05
+                    if sentence.startswith(("Dans ces conditions", "En bref", "Par ailleurs")):
+                        score -= 1
+                    candidates.append((score, p, sentence, matched))
+                    doc_coverage.setdefault(p.doc_id, set()).update(matched)
+                    doc_top_score[p.doc_id] = max(doc_top_score.get(p.doc_id, 0.0), p.score)
+                    doc_best_sentence[p.doc_id] = max(doc_best_sentence.get(p.doc_id, 0.0), base_score)
 
-        if not selected_lines:
-            p0 = passages[0]
-            cite = f"[{p0.title}, {p0.organization}, {p0.publication_date}, {p0.page_or_section}]"
-            selected_lines.append(f"- {p0.text[:300].strip()} {cite}")
+        if not candidates:
+            return NOT_FOUND_MESSAGE, []
+
+        best_doc = max(doc_coverage, key=lambda doc: (
+            min(len(doc_coverage[doc]), 2), doc_best_sentence[doc], doc_top_score[doc]
+        ))
+        candidates.sort(key=lambda item: item[0], reverse=True)
+        first = next(item for item in candidates if item[1].doc_id == best_doc)
+        selected = [(first[1], first[2])]
+        covered = set(first[3])
+        sentences_in_chunk = _split_sentences(first[1].text)
+        following = sentences_in_chunk.index(first[2]) + 1
+        following_sentence = sentences_in_chunk[following] if following < len(sentences_in_chunk) else None
+        second = following_sentence if norm_query.startswith(("pourquoi", "en quoi")) else None
+        if second is None:
+            for _, passage, sentence, matched in candidates:
+                if passage.chunk_id == first[1].chunk_id and sentence != first[2] and matched - covered:
+                    second = sentence
+                    break
+        if second is None:
+            second = following_sentence
+        if second is not None:
+            selected.append((first[1], second))
+
+        selected_lines = [
+            f"- {sentence} [{p.title}, {p.organization}, {p.publication_date}, {p.page_or_section}]"
+            for p, sentence in selected
+        ]
+        cited_passages = [first[1]]
 
         header = "D'après les documents officiels de la NARSA et du Code de la route marocain :"
-        return header + "\n\n" + "\n".join(selected_lines)
+        return header + "\n\n" + "\n".join(selected_lines), cited_passages
 
     def _try_ollama(self, query: str, passages: List[RetrievedPassage]) -> Optional[str]:
         if not self.ollama_url:
@@ -209,5 +276,19 @@ class CitedRAGAnswerer:
         if llm_text:
             return RAGAnswer(clean_q, True, llm_text, citations, passages, top_score, "ollama")
 
-        answer_text = self._synthesize_extractive(clean_q, top_passages)
+        answer_text, cited_passages = self._synthesize_extractive(clean_q, passages)
+        if not cited_passages:
+            return RAGAnswer(clean_q, False, NOT_FOUND_MESSAGE, [], passages, top_score, "extractive")
+        citations = [
+            {
+                "doc_id": p.doc_id,
+                "title": p.title,
+                "organization": p.organization,
+                "publication_date": p.publication_date,
+                "page_or_section": p.page_or_section,
+                "url": p.url,
+                "score": round(p.score, 4),
+            }
+            for p in cited_passages
+        ]
         return RAGAnswer(clean_q, True, answer_text, citations, passages, top_score, "extractive")
